@@ -15,7 +15,7 @@ export default function Header() {
 
   const navLinks = [
     { label: t("nav.experience"), href: "/#experience" },
-    { label: t("nav.projects"), href: "/#projects" },
+    { label: t("nav.projects"), href: "/#selected-work" },
     { label: t("nav.skills"), href: "/#skills" },
     { label: t("nav.contact"), href: "/#contact" },
   ];

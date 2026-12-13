@@ -33,6 +33,7 @@ const sectionTexts = {
     highlights: "개발 내역",
     relatedArticle: "관련 기사",
     presentation: "발표자료",
+    relatedProjects: "관련 프로젝트",
   },
   en: {
     back: "All Projects",
@@ -44,6 +45,7 @@ const sectionTexts = {
     highlights: "Development Highlights",
     relatedArticle: "Related Article",
     presentation: "Presentation",
+    relatedProjects: "Related Projects",
   },
 };
 
@@ -85,6 +87,18 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
   };
 
   const designImages = getDesignImages();
+  const relatedProjects =
+    project.slug === "itsme"
+      ? [{ slug: "itsmeal", title: language === "ko" ? "잇츠밀" : "ItsMeal" }]
+      : project.slug === "itsmeal"
+        ? [
+            { slug: "itsme", title: language === "ko" ? "잇츠미" : "ItsMe" },
+            {
+              slug: "barrier-free-kiosk",
+              title: language === "ko" ? "베리어프리 키오스크" : "Barrier-Free Kiosk",
+            },
+          ]
+        : [];
 
   return (
     <article className="flex flex-col gap-8 md:gap-12 section-padding py-8 md:py-16 w-full max-w-5xl mx-auto">
@@ -159,6 +173,20 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
         <p className="text-base md:text-lg text-[var(--text-secondary)] leading-relaxed">
           {project.description}
         </p>
+        {relatedProjects.length > 0 && (
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
+            <span className="text-[var(--text-muted)]">{texts.relatedProjects}</span>
+            {relatedProjects.map(({ slug, title }) => (
+              <Link
+                key={slug}
+                href={`/portfolio/${slug}`}
+                className="font-semibold text-[var(--accent-cyan)] hover:underline"
+              >
+                {title}
+              </Link>
+            ))}
+          </div>
+        )}
       </section>
 
       {/* 스크린샷 */}

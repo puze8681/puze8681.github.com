@@ -173,25 +173,25 @@ type Copy = {
 const copy: Record<Language, Copy> = {
   ko: {
     summary:
-      "모바일을 중심으로 백엔드·인프라·AI 워크플로를 연결해 온 7년차 Product Engineer입니다. 불명확한 문제를 0→1 제품으로 정의하고 출시와 고객 도입, 장기 운영까지 책임져 왔으며, 최근 Pinta AI에 AI Security Forward Deployed Engineer로 합류했습니다.",
+      profile.summary.ko,
     capabilities: [
       [
-        "고객 배포와 기술 검증",
-        "고객 환경을 파악해 PoC 성공 기준, 기술 연동과 검증 시나리오를 설계하고 현장의 요구를 제품으로 연결합니다.",
+        "고객 기술 도입",
+        "고객 요구 파악부터 기술 연동·검증·배포까지 도입 전반을 담당하고 현장의 요구를 제품에 반영합니다.",
       ],
       [
-        "모바일 제품 오너십",
-        "Flutter iOS·Android 앱의 설계·출시와 CI/CD 구축, 운영 개선을 맡고 플랫폼·현장 제약을 해결합니다.",
+        "모바일 앱 개발·운영",
+        "Flutter로 iOS·Android 앱을 설계하고 출시합니다. CI/CD를 구축하고 운영 중 발생한 문제를 개선합니다.",
       ],
       [
-        "0→1 제품화와 확장",
-        "고객과 제품이 없는 단계에서 첫 버전을 만들고 실제 도입과 확장 가능한 운영 구조까지 연결합니다.",
+        "제품 첫 출시와 확장",
+        "첫 버전을 출시하고 첫 고객사 도입 이후에도 제품을 여러 고객 환경으로 확장한 경험이 있습니다.",
       ],
     ],
     sections: {
       capabilities: "핵심 역량",
       experience: "경력",
-      selected: "선별 프로젝트",
+      selected: "외부 프로젝트",
       skills: "핵심 기술",
       education: "학력 및 수료",
       awards: "대표 수상",
@@ -199,16 +199,16 @@ const copy: Record<Language, Copy> = {
     companies: [
       {
         name: "Pinta AI",
-        role: "AI Security Forward Deployed Engineer",
+        role: "Forward Deployed Engineer (AI Security)",
         period: "2026.10.12 - 현재",
         projects: [
           {
-            name: "AI 에이전트 런타임 보안 고객 배포",
-            period: "2026.10.12 - 현재",
+            name: "고객 기술 도입 및 운영 개선",
+            period: "",
             bullets: [
-              "고객 환경의 PoC 성공 기준과 검증 시나리오를 설계하고 수집 서버·에이전트 트래픽·탐지 룰을 연동하는 역할로 합류",
-              "CISO·보안 엔지니어링·AI 플랫폼 담당자와의 기술 미팅에서 탐지 근거·오탐·성능 이슈를 검증하는 역할",
-              "신규 에이전트와 MCP의 실행 권한·위험 패턴을 조사해 탐지 로직과 제품 우선순위로 연결하는 역할",
+              "고객 PoC용 Python SDK에 실행 기록·민감정보 마스킹·정책 기반 차단을 구현하고 Pinta 운영 환경에 배포",
+              "사업협력 오피스아워에서 만난 금융사에 협력제안서·기술 소개서를 전달하고, COMEUP에서 만난 5개 기업에 데모·담당팀 연결 등 후속 제안",
+              "제조업 고객 현장 요구를 바탕으로 4주 PoC를 제안하고, CRM 개편 과정에서 영업 기회 10건을 신규 등록",
             ],
           },
         ],
@@ -222,8 +222,8 @@ const copy: Record<Language, Copy> = {
             name: "AI 언어 학습 모바일 제품",
             period: "2026.07 - 2026.09",
             bullets: [
-              "모바일 CI/CD를 적용하고 빌드 과정을 개선해 21분대에서 6분대로 약 71% 단축",
-              "영어 전용 학습 경험을 일본어까지 확장하고 단어·표현 저장 및 반복 학습 기능 개발",
+              "모바일 CI/CD를 도입하고 빌드 시간을 21분대에서 6분대로 약 70% 단축",
+              "일본어 학습과 단어·표현을 드래그해 저장하고 복습하는 기능 출시",
               "예약 통화 처리 병목을 분석하고 스케줄러·디스패처·큐·통화 실행 워커로 책임을 분리한 개선 구조 설계",
             ],
           },
@@ -238,9 +238,9 @@ const copy: Record<Language, Copy> = {
             name: "잇츠미·잇츠밀",
             period: "2021.12 - 2026.02",
             bullets: [
-              "서비스와 고객사가 없던 시점에 합류해 2개월 만에 잇츠미를 출시하고 한국외대의 첫 고객 도입으로 연결",
-              "외부 POS·키오스크 연동 과제를 자체 제품 잇츠밀로 전환해 0→1 설계·개발",
-              "두 제품 통합 기준 13개 대학·100+ 매장·300+ 기기 운영, 외부 투자 없이 흑자 전환한 시점까지 핵심 제품 개발·운영",
+              "합류 후 2개월 만에 잇츠미 출시. 한국외국어대학교가 첫 고객사로 서비스 도입",
+              "외부 POS·키오스크 연동을 검토한 뒤 잇츠밀을 자체 개발해 주문·결제와 매장 운영을 연결",
+              "퇴사 시점에 두 제품은 13개 대학에 도입. 외부 투자 없이 흑자 전환한 시점까지 핵심 제품 개발·운영을 담당",
             ],
           },
           {
@@ -299,14 +299,14 @@ const copy: Record<Language, Copy> = {
     ],
     selected: [
       [
-        "한국외대 AI 학사 챗봇",
-        "2026.08 - 현재 · 2026.09 PoC",
-        "구조적 RAG와 근거 인용, 검증·회귀 테스트 체계를 구축했습니다. 2026년 9월 오픈 2주차 기준 DAU 약 80명, 하루 질문 약 300건을 기록했습니다.",
+        "댓츠원 면접 AI",
+        "2026.10 - 현재",
+        "생활기록부 기반 면접 연습 서비스를 개발·운영합니다. 화면을 새로 불러와도 답변을 보존하고, 결과 저장에 실패했을 때 복구할 수 있도록 개선했습니다.",
       ],
       [
-        "댓츠원 DX 플랫폼",
-        "2026.05 - 2026.10 예정",
-        "입시 컨설팅랩의 관리자 웹·학생용 PWA·내부 키오스크를 통합 구축하고 상담 흐름의 AI 전환을 진행하고 있습니다.",
+        "한국외대 AI 학사 챗봇",
+        "2026.08 - 현재 · 2026.09 PoC",
+        "학칙을 검색해 답변에 근거 조항을 표시합니다. 2026년 9월 공개 2주 차 기준 일일 활성 사용자 약 80명, 하루 질문 약 300건을 기록했습니다.",
       ],
     ],
     skills: [
@@ -342,25 +342,25 @@ const copy: Record<Language, Copy> = {
   },
   en: {
     summary:
-      "A product engineer with seven years of experience connecting mobile, backend, infrastructure, and AI workflows. I turn ambiguous problems into zero-to-one products and own them through launch, adoption, and long-term operations. I recently joined Pinta AI as an AI Security Forward Deployed Engineer.",
+      profile.summary.en,
     capabilities: [
       [
-        "Customer deployment and validation",
-        "Define PoC success criteria, technical integrations, and validation scenarios, then turn field requirements into product signals.",
+        "Customer integration and deployment",
+        "Define requirements, integrate and validate the product in customer environments, and bring customer feedback into product development.",
       ],
       [
-        "Mobile product ownership",
-        "Own Flutter iOS and Android architecture, release, CI/CD, and operational improvement across platform and field constraints.",
+        "Mobile development and operations",
+        "Design and ship Flutter apps for iOS and Android, set up CI/CD, and fix issues that surface in production.",
       ],
       [
-        "Zero-to-one and scale",
-        "Build the first usable product before customers exist, then carry it into adoption and scalable operations.",
+        "Product launch and growth",
+        "Ship the first release, support the first customer, and adapt the product to work across more customer environments.",
       ],
     ],
     sections: {
       capabilities: "Core Capabilities",
       experience: "Experience",
-      selected: "Selected Projects",
+      selected: "Client Projects",
       skills: "Core Technologies",
       education: "Education & Training",
       awards: "Selected Awards",
@@ -368,16 +368,16 @@ const copy: Record<Language, Copy> = {
     companies: [
       {
         name: "Pinta AI",
-        role: "AI Security Forward Deployed Engineer",
+        role: "Forward Deployed Engineer (AI Security)",
         period: "2026.10.12 - Present",
         projects: [
           {
-            name: "Customer Deployment for AI Agent Runtime Security",
-            period: "2026.10.12 - Present",
+            name: "Customer Integration and Operations",
+            period: "",
             bullets: [
-              "Joined to define PoC success criteria and validation scenarios and own collector, agent-traffic, and detection-rule integration",
-              "Role scope includes technical discussions with CISOs, security engineering leaders, and AI platform teams on evidence, false positives, and performance",
-              "Role scope includes researching agent and MCP risks and translating findings into detection logic and product priorities",
+              "Built and deployed a Python SDK to Pinta production for a customer PoC, with agent logging, data masking, and policy-based tool blocking",
+              "Sent a proposal and technical brief to a financial firm after office hours and tailored follow-up proposals to five companies met at COMEUP",
+              "Proposed a four-week PoC after a manufacturing-site visit and logged ten new sales opportunities while redesigning the CRM",
             ],
           },
         ],
@@ -391,8 +391,8 @@ const copy: Record<Language, Copy> = {
             name: "AI language-learning mobile product",
             period: "2026.07 - 2026.09",
             bullets: [
-              "Introduced mobile CI/CD and reduced build time from 21 minutes to 6 minutes, about 71%",
-              "Expanded the English-only experience to Japanese and built save-and-review learning for words and expressions",
+              "Introduced mobile CI/CD and cut build time by roughly 70%, from about 21 to about 6 minutes",
+              "Shipped Japanese learning and let users drag to save words and expressions for review",
               "Designed a scheduled-call architecture separating scheduler, dispatcher, queue, and call-execution workers",
             ],
           },
@@ -407,9 +407,9 @@ const copy: Record<Language, Copy> = {
             name: "ItsMe and ItsMeal",
             period: "2021.12 - 2026.02",
             bullets: [
-              "Joined before a live service or customer existed, launched ItsMe in two months, and enabled HUFS as the first customer",
-              "Turned an external POS/kiosk integration task into the zero-to-one ItsMeal product",
-              "Scaled the combined products to 13 universities, 100+ stores, and 300+ devices and owned core development through profitability",
+              "Launched ItsMe within two months of joining. Hankuk University of Foreign Studies became the first customer",
+              "Evaluated external POS and kiosk systems, then built ItsMeal in-house to connect ordering, payments, and store operations",
+              "The two products reached 13 universities by my departure. Owned core development and operations through the company’s transition to profitability without outside investment",
             ],
           },
           {
@@ -468,14 +468,14 @@ const copy: Record<Language, Copy> = {
     ],
     selected: [
       [
-        "HUFS AI Academic Chatbot",
-        "2026.08 - Present · PoC since 2026.09",
-        "Built structural RAG, source citations, and regression validation. Reached about 80 DAU and 300 daily questions in the second week after its September 2026 launch.",
+        "That'sOne AI Interview Practice",
+        "2026.10 - Present",
+        "Build and operate a web app for admissions interview practice based on school records. Added draft recovery after refresh and result recovery after failed saves.",
       ],
       [
-        "That'sOne DX Platform",
-        "2026.05 - planned 2026.10",
-        "Building an integrated admin web app, student PWA, and internal kiosk while converting consulting into an AI-assisted workflow.",
+        "HUFS AI Academic Chatbot",
+        "2026.08 - Present · PoC since 2026.09",
+        "Built a chatbot that retrieves and cites academic regulations. It reached about 80 daily active users and 300 questions per day in week two after its September 2026 launch.",
       ],
     ],
     skills: [
@@ -601,7 +601,9 @@ export default function ResumeDocument({ language }: { language: Language }) {
                 <View key={project.name} style={styles.project}>
                   <View style={styles.projectTop}>
                     <Text style={styles.projectName}>{project.name}</Text>
-                    <Text style={styles.projectPeriod}>{project.period}</Text>
+                    {project.period && (
+                      <Text style={styles.projectPeriod}>{project.period}</Text>
+                    )}
                   </View>
                   {project.bullets.map((bullet) => (
                     <Text key={bullet} style={styles.bullet}>
@@ -617,12 +619,19 @@ export default function ResumeDocument({ language }: { language: Language }) {
       </Page>
       <Page size="A4" style={styles.page}>
         <Header language={language} />
-        <Section title={t.sections.experience}>
+        <Section title={language === "ko" ? "이전 경력" : "Earlier Experience"}>
           {t.companies.slice(3).map((company) => (
             <View key={company.name} style={styles.companyTop} wrap={false}>
               <View>
                 <Text style={styles.compactTitle}>{company.name}</Text>
                 <Text style={styles.companyRole}>{company.role}</Text>
+                {company.name === (language === "ko" ? "로플랫" : "Loplat") && (
+                  <Text style={styles.compactText}>
+                    {language === "ko"
+                      ? "Android 앱과 Flask 서버를 운영하고, React Native SDK 샘플을 개발했습니다."
+                      : "Maintained an Android app and Flask backend and built a React Native SDK sample."}
+                  </Text>
+                )}
               </View>
               <Text style={styles.companyPeriod}>{company.period}</Text>
             </View>

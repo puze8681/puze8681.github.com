@@ -349,15 +349,15 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
       title: "잇츠밀 - It's Meal",
       period: "2022.02 - 2026.02",
       description:
-        "외부 POS·키오스크 연동 과정에서 자체 구축이 더 적합하다고 판단해 새로 만든 매장 운영 플랫폼입니다. 계획에 없던 제품을 잇츠미와 함께 13개 대학, 100개 이상 매장, 300대 이상 기기에서 운영되는 솔루션으로 확장했습니다. (2026년 2월 기준)",
+        "외부 POS·키오스크 연동을 검토한 뒤 잇츠미의 주문·결제와 매장 운영을 연결하는 잇츠밀을 자체 개발했습니다. 2025년 여름 기준 100개 이상 매장에 도입했고, 기기 300대 이상을 설치했습니다. 잇츠미·잇츠밀 도입 대학은 2026년 2월 퇴사 시점에 13곳이었습니다.",
       tech: ["Flutter", "Dart", "Sentry", "GitHub Actions", "Slack"],
       links: [],
       stats: {
         primary: "13개",
-        primaryLabel: "도입 대학",
+        primaryLabel: "도입 대학 · 2026.02",
         secondary: "100+",
-        secondaryLabel: "도입 매장",
-        features: "설치 기기 300+",
+        secondaryLabel: "도입 매장 · 2025년 여름",
+        features: "설치 기기 300대 이상 · 2025년 여름",
       },
       hasDesignImages: true,
       hasHighlights: "itsmeal",
@@ -369,7 +369,7 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
       title: "잇츠미 - It'sMe 2.0",
       period: "2021.12 - 2026.02",
       description:
-        "고객사와 매출, 운영 서비스가 없던 단계에서 입사 직후 2개월간 Flutter 앱을 개발해 출시했습니다. 한국외국어대학교의 첫 고객 도입에서 13개 대학으로 확장됐으며, 도입 대학 증가분을 반영한 퇴사 시점 추정치는 전체 사용자 11만 명 이상·MAU 6만 명 이상입니다. 외부 투자 없이 사업을 이어온 회사가 흑자 전환하는 시점까지 핵심 제품 개발·운영을 담당했습니다.",
+        "고객사와 매출, 운영 중인 서비스가 없던 시기에 합류해 2개월 만에 Flutter 앱을 출시했습니다. 한국외국어대학교가 첫 고객사가 됐고, 2026년 2월 퇴사 시점에 잇츠미·잇츠밀 도입 대학은 13곳이었습니다. 외부 투자 없이 흑자 전환한 시점까지 핵심 제품의 개발과 운영을 맡았습니다.",
       tech: ["Flutter", "Dart", "Fastlane", "Firebase", "BLoC"],
       links: [
         {
@@ -382,10 +382,10 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
         },
       ],
       stats: {
-        primary: "11만+",
-        primaryLabel: "전체 사용자 추정",
-        secondary: "6만+",
-        secondaryLabel: "MAU 추정",
+        primary: "9만+",
+        primaryLabel: "전체 사용자 · 2025년 여름",
+        secondary: "5만+",
+        secondaryLabel: "월간 활성 사용자 · 2025년 여름",
         features: "13개 대학 · 2026.02",
       },
       hasAppDesignImages: true,
@@ -400,15 +400,15 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
       title: "ItsMeal - It's Meal",
       period: "2022.02 - 2026.02",
       description:
-        "A store-operations platform created after concluding that an in-house product was better than integrating external POS and kiosk solutions. Scaled alongside ItsMe to 13 universities, 100+ stores, and 300+ installed devices. (As of February 2026)",
+        "After evaluating external POS and kiosk systems, I built ItsMeal in-house to connect ItsMe's ordering and payments with store operations. ItsMeal reached 100+ stores and 300+ installed devices in summer 2025. The two products reached 13 universities by February 2026.",
       tech: ["Flutter", "Dart", "Sentry", "GitHub Actions", "Slack"],
       links: [],
       stats: {
         primary: "13",
-        primaryLabel: "Universities",
+        primaryLabel: "Universities · Feb 2026",
         secondary: "100+",
-        secondaryLabel: "Stores",
-        features: "300+ installed devices",
+        secondaryLabel: "Stores · Summer 2025",
+        features: "300+ installed devices · Summer 2025",
       },
       hasDesignImages: true,
       hasHighlights: "itsmeal",
@@ -420,7 +420,7 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
       title: "ItsMe - It'sMe 2.0",
       period: "2021.12 - 2026.02",
       description:
-        "Built and launched the Flutter app within two months when the company had no customers, revenue, or live service. It expanded from HUFS to 13 universities; estimates adjusted for that university growth indicate 110K+ total users and 60K+ MAU by departure. I owned core product development and operations through the point when the bootstrapped company reached profitability.",
+        "I built and launched the Flutter app within two months of joining, when the company had no customers, revenue, or live service. Hankuk University of Foreign Studies became the first customer. ItsMe and ItsMeal reached 13 universities by my departure in February 2026. I owned core product development and operations until the company reached profitability without outside investment.",
       tech: ["Flutter", "Dart", "Fastlane", "Firebase", "BLoC"],
       links: [
         {
@@ -433,10 +433,10 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
         },
       ],
       stats: {
-        primary: "110K+",
-        primaryLabel: "Est. users",
-        secondary: "60K+",
-        secondaryLabel: "Est. MAU",
+        primary: "90K+",
+        primaryLabel: "Total users · Summer 2025",
+        secondary: "50K+",
+        secondaryLabel: "Monthly active users · Summer 2025",
         features: "13 universities · Feb 2026",
       },
       hasAppDesignImages: true,
@@ -449,13 +449,33 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
 export const otherProjectsData: LocalizedData<Project[]> = {
   ko: [
     {
+      id: 21,
+      slug: "pinta-agent-sdk",
+      tag: "회사 프로젝트 · FDE / AI Security",
+      title: "Pinta AI 고객용 Python AgentRunner SDK",
+      period: "2026.10 - 현재 · 2026.12.12 기준",
+      description:
+        "고객 PoC를 위해 Python AgentRunner용 SDK를 개발했습니다. 실행 기록과 정책 판정 결과를 Pinta 백엔드와 운영 콘솔에 연동한 뒤 Pinta 운영 환경에 배포했습니다. 고객에게 SDK와 설치 가이드를 전달하고, PoC 중 제보된 마스킹 문제를 재현해 개선했습니다.",
+      tech: ["Python", "SDK", "Agent Runtime", "Policy Integration", "API Integration"],
+      links: [{ label: "서비스", url: "https://pinta.sh/" }],
+      features: [
+        "고객 AgentRunner 샘플을 실행하는 테스트 환경 구성과 일반 응답·스트리밍 검증",
+        "모델·도구 호출 기록, 민감정보 마스킹, 실행 전 정책 판정·차단 구현",
+        "Audit Log·AI Assets·Incident Flow 3개 운영 콘솔 화면과 백엔드에 실행 기록 연동",
+        "관찰 모드의 탐지와 차단 모드의 실제 실행 차단을 콘솔에 구분해 표시",
+        "2026.11.17~18 Pinta 운영 환경 반영 확인 후 고객에게 SDK·설치 가이드·콘솔 접속 안내 전달",
+        "고객 제보 기반 합성 입력 6건을 SDK 3개 버전에서 비교하고 마스킹 개선판 병합",
+        "개선판 설치본 테스트 92개 통과와 검증 결과 고객 회신",
+      ],
+    },
+    {
       id: 17,
       slug: "heyring-ai",
       tag: "Product Engineering",
       title: "헤이링(Heyring) AI",
       period: "2026.07 - 2026.09",
       description:
-        "하이퍼노바의 AI 언어 학습 서비스입니다. Product Engineer로 합류한 직후 모바일 CI/CD를 적용해 빌드 시간을 21분대에서 6분대로 약 71% 단축했고, 일본어 학습과 단어·표현 저장 기능을 출시했습니다. 예약 통화 처리의 병목을 줄이기 위한 인프라 개선도 설계했습니다.",
+        "하이퍼노바의 AI 언어 학습 서비스입니다. Product Engineer로 합류한 직후 모바일 CI/CD를 적용해 빌드 시간을 21분대에서 6분대로 단축했고, 일본어 학습과 단어·표현 저장 기능을 출시했습니다. 예약 통화 처리의 병목을 줄이기 위한 인프라 개선도 설계했습니다.",
       tech: [
         "Flutter",
         "Dart",
@@ -475,7 +495,7 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         },
       ],
       features: [
-        "모바일 CI/CD 적용 및 최적화: 빌드 21분대 → 6분대 (약 71% 단축)",
+        "모바일 CI/CD를 도입하고 빌드 시간을 21분대에서 6분대로 단축",
         "영어 전용 서비스에 일본어 학습 지원 추가",
         "단어·표현을 드래그해 저장하고 반복 학습하는 기능 개발",
         "1분 주기 스케줄러·판단/디스패처·큐·통화 실행 워커로 예약 통화 처리 역할 분리 설계",
@@ -483,13 +503,40 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       ],
     },
     {
+      id: 22,
+      slug: "thats-one-interview-ai",
+      tag: "외부 프로젝트 · AI / Product Engineering",
+      title: "댓츠원 면접 AI",
+      period: "2026.10 - 현재",
+      description:
+        "학생이 학교생활기록부를 바탕으로 대학 입시 면접을 연습하는 웹 서비스입니다. 활동별 맞춤 질문 생성부터 음성·텍스트 답변, AI 피드백과 PDF 리포트까지 개발하고 운영하고 있습니다.",
+      tech: ["Gemini", "Cloud Speech-to-Text", "Cloud Run", "GitHub Actions"],
+      links: [],
+      features: [
+        "학교생활기록부 PDF를 분석해 활동별 면접 질문을 만들고, 질문의 근거가 된 원문을 함께 표시",
+        "텍스트와 음성 답변을 지원하고, 음성은 텍스트로 변환해 평가에 활용",
+        "문항별 피드백을 제공하고, 연습 이력과 PDF 리포트에서 결과를 다시 확인할 수 있도록 구현",
+        "Cloud Run에 배포하고, 화면을 새로 불러와도 작성 중인 답변이 유지되도록 개선. PDF 읽기 오류 진단과 결과 저장 실패 시 복구도 보완",
+      ],
+      images: [
+        {
+          src: "/images-pdf/thatsone/interview-report.png",
+          alt: "댓츠원 면접 AI의 가상 샘플 연습 리포트",
+        },
+        {
+          src: "/images/thatsone/interview-question.png",
+          alt: "가상 학교생활기록부를 바탕으로 만든 면접 질문과 원문 확인 영역",
+        },
+      ],
+    },
+    {
       id: 18,
       slug: "thats-one",
       tag: "외부 프로젝트 · DX / Full-Stack",
       title: "댓츠원 - 입시 컨설팅랩 DX 플랫폼",
-      period: "2026.05 - 2026.10 예정",
+      period: "2026.05 - 2026.10",
       description:
-        "대치동 입시 컨설팅랩의 운영 전반을 디지털 전환하는 통합 플랫폼입니다. 관리자 웹, 학생용 PWA, 내부 키오스크를 구축하고 실장이 직접 수행하던 학생 상담 프로세스를 AI 기반 워크플로우로 전환하고 있으며, 2026년 10월 마무리 예정입니다.",
+        "대치동 입시 컨설팅랩의 운영 전반을 디지털 전환하는 통합 플랫폼입니다. 관리자 웹, 학생용 PWA, 내부 키오스크를 구축하고 실장이 진행하던 학생 상담 업무에 AI를 활용할 수 있도록 지원했습니다.",
       tech: [
         "Next.js",
         "React",
@@ -519,12 +566,12 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       title: "한국외대 AI 학사 챗봇",
       period: "2026.08 - 현재 (2026.09 PoC)",
       description:
-        "한국외국어대학교 전자규정집과 학사 데이터를 기반으로 학사 질문에 답변하고 근거 조항을 함께 제시하는 AI 챗봇입니다. 오픈 2주차에 DAU 약 80명, 하루 질문 약 300건을 기록하며 교육 AX PoC를 진행하고 있습니다. (2026년 9월 기준)",
+        "한국외국어대학교 전자규정집과 학사 데이터를 기반으로 학사 질문에 답변하고 근거 조항을 함께 제시하는 AI 챗봇입니다. 2026년 9월 공개 2주 차에 일일 활성 사용자 약 80명, 하루 질문 약 300건을 기록했습니다. PoC를 진행 중입니다.",
       tech: ["React", "TypeScript", "FastAPI", "RAG", "LLM", "Vector Search"],
       links: [{ label: "서비스", url: "https://chat.hufs.ac.kr/" }],
       features: [
-        "오픈 2주차 DAU 약 80명·하루 질문 약 300건 (2026년 9월 기준)",
-        "검증된 Q&A DB와 구조적 RAG를 결합한 하이브리드 답변",
+        "2026년 9월 공개 2주 차 기준 일일 활성 사용자 약 80명, 하루 질문 약 300건",
+        "검증된 Q&A와 학칙·규정 조항 검색을 함께 활용해 답변",
         "답변별 학칙·규정 근거 조항 인용",
         "낮은 신뢰도 답변의 직원 검토·승인 워크플로우",
         "질의 정규화와 회귀 테스트 기반 품질 검증",
@@ -541,16 +588,16 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       slug: "pinta-ai-ax",
       tag: "합류 전 외부 프로젝트 · AX / Automation",
       title: "Pinta AI 내부 운영 AX",
-      period: "2026.07 - 2026.10",
+      period: "2026.07 - 2026.09 · 합류 전",
       description:
-        "AI 에이전트와 MCP의 실행을 관찰·통제하는 미국 법인 보안 기업 Pinta AI에 합류하기 전 수행한 내부 운영 AX 프로젝트입니다. 반복 업무 자동화를 설계·구축하고 일부 운영 워크플로우를 클라우드 환경으로 이관했습니다.",
-      tech: ["TypeScript", "Node.js", "PostgreSQL", "Playwright", "GCP", "LLM"],
+        "Pinta AI 합류 전 외부 프로젝트로 부가세 증빙 수집·분류와 지원사업 서류 작성, 영업·투자 CRM 초기 구축을 수행했습니다. 설치 가이드와 사용자 피드백으로 예외 처리를 보완했습니다. 입사 후 CRM 개편과 클라우드 운영 전환은 Pinta AI 재직 경력에 별도로 정리했습니다.",
+      tech: ["TypeScript", "Node.js", "PostgreSQL", "Playwright", "LLM"],
       links: [{ label: "Website", url: "https://pinta.sh/" }],
       features: [
-        "재무·영업·운영 반복 업무의 자동화 설계·구축",
-        "문서 생성·검증과 데이터 관리 워크플로우 개선",
-        "로컬 업무 도구의 클라우드 운영 환경 전환",
-        "일부 자동화 흐름을 실제 운영 환경에 단계적으로 이관",
+        "카드 내역과 메일 증빙을 대조해 영수증 연결·확인 필요 거래 분류 자동화",
+        "원거래가 명확한 취소·환불을 자동 판정하고 애매한 건 담당자 확인으로 분리",
+        "회사 자료 기반 지원사업 신청서 작성·HWPX 출력·예산 검산 도구 구현",
+        "영업·투자 CRM과 지출 대시보드 초기 구축 및 사용 피드백 반영",
         "프로젝트 협업을 거쳐 2026년 10월 AI Security FDE로 합류",
       ],
     },
@@ -893,13 +940,33 @@ export const otherProjectsData: LocalizedData<Project[]> = {
   ],
   en: [
     {
+      id: 21,
+      slug: "pinta-agent-sdk",
+      tag: "Company Project · FDE / AI Security",
+      title: "Pinta AI Customer Python AgentRunner SDK",
+      period: "2026.10 - Present · as of Dec 12, 2026",
+      description:
+        "Built a Python AgentRunner SDK for a customer PoC. Connected execution logs and policy decisions to Pinta's backend and console, then deployed the integration to Pinta production. Delivered the SDK and installation guide to the customer and reproduced and fixed masking issues reported during the PoC.",
+      tech: ["Python", "SDK", "Agent Runtime", "Policy Integration", "API Integration"],
+      links: [{ label: "Service", url: "https://pinta.sh/" }],
+      features: [
+        "Built a test environment for the customer sample and validated regular and streaming responses",
+        "Implemented model/tool-call recording, sensitive-data masking, and pre-execution policy evaluation and blocking",
+        "Connected execution records to the backend and three console views: Audit Log, AI Assets, and Incident Flow",
+        "Distinguished observed detections from actions actually blocked in the console",
+        "Verified Pinta production updates on Nov 17-18, 2026, then delivered the SDK, installation guide, and console-access instructions",
+        "Compared six synthetic customer-reported cases across three SDK versions and merged masking fixes",
+        "Passed 92 tests against the installed updated package and sent validation results to the customer",
+      ],
+    },
+    {
       id: 17,
       slug: "heyring-ai",
       tag: "Product Engineering",
       title: "Heyring AI",
       period: "2026.07 - 2026.09",
       description:
-        "Hypernova's AI language-learning service. Immediately after joining as a Product Engineer, I introduced mobile CI/CD and cut build time from 21 minutes to 6 minutes (about 71%), shipped Japanese learning and drag-to-save vocabulary features, and designed an improved scheduled-call architecture.",
+        "Hypernova's AI language-learning service. Immediately after joining as a Product Engineer, I introduced mobile CI/CD and cut build time from about 21 minutes to about 6 minutes, shipped Japanese learning and drag-to-save vocabulary features, and designed an improved scheduled-call architecture.",
       tech: [
         "Flutter",
         "Dart",
@@ -919,7 +986,7 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         },
       ],
       features: [
-        "Introduced and optimized mobile CI/CD: build time from 21 to 6 minutes (about 71% less build time)",
+        "Introduced mobile CI/CD and cut build time from about 21 minutes to about 6 minutes",
         "Expanded the English-only experience to Japanese learning",
         "Built drag-to-save and study flows for words and expressions",
         "Designed a scheduled-call architecture separating scheduler, decision/dispatcher, queue, and call-execution workers",
@@ -927,13 +994,40 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       ],
     },
     {
+      id: 22,
+      slug: "thats-one-interview-ai",
+      tag: "Client Project · AI / Product Engineering",
+      title: "That'sOne AI Interview Practice",
+      period: "2026.10 - Present",
+      description:
+        "I build and operate a web app that helps students prepare for university admissions interviews using their school records. It generates questions about their activities, accepts spoken and written answers, and provides AI feedback and PDF reports.",
+      tech: ["Gemini", "Cloud Speech-to-Text", "Cloud Run", "GitHub Actions"],
+      links: [],
+      features: [
+        "Generate questions from a school-record PDF and show the source passage behind each question",
+        "Support written and spoken answers, with speech-to-text for evaluation",
+        "Provide feedback by question, practice history, and downloadable PDF reports",
+        "Manage Cloud Run releases, preserve drafts during app refreshes, and improve PDF error diagnostics and result recovery",
+      ],
+      images: [
+        {
+          src: "/images-pdf/thatsone/interview-report.png",
+          alt: "That'sOne interview practice report using synthetic data",
+        },
+        {
+          src: "/images/thatsone/interview-question.png",
+          alt: "Interview question and source reference from a synthetic school record",
+        },
+      ],
+    },
+    {
       id: 18,
       slug: "thats-one",
       tag: "Client Project · DX / Full-Stack",
       title: "That's One - Admissions Consulting DX Platform",
-      period: "2026.05 - planned 2026.10",
+      period: "2026.05 - 2026.10",
       description:
-        "An integrated platform digitizing operations for an admissions consulting lab in Daechi-dong. The internal admin web, student PWA, kiosk, and AI-assisted counseling workflow are in development, with completion planned for October 2026.",
+        "An integrated platform digitizing operations for an admissions consulting lab in Daechi-dong. Built an admin web app, a student PWA, and an internal kiosk, and added AI support for student counseling.",
       tech: [
         "Next.js",
         "React",
@@ -963,12 +1057,12 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       title: "HUFS AI Academic Chatbot",
       period: "2026.08 - Present (PoC since 2026.09)",
       description:
-        "An AI chatbot that answers academic questions using HUFS regulations and academic data, with citations to the relevant provisions. In its second week after launch, it reached about 80 DAU and 300 questions per day while the education AX PoC continued. (As of September 2026)",
+        "An AI chatbot that answers academic questions using HUFS regulations and academic data, with citations to the relevant provisions. It recorded about 80 daily active users and 300 questions per day in its second week after the September 2026 launch. The PoC is ongoing.",
       tech: ["React", "TypeScript", "FastAPI", "RAG", "LLM", "Vector Search"],
       links: [{ label: "Service", url: "https://chat.hufs.ac.kr/" }],
       features: [
-        "About 80 DAU and 300 questions per day in its second week (as of September 2026)",
-        "Hybrid answers combining a verified Q&A database with structural RAG",
+        "About 80 daily active users and 300 questions per day in week two after the September 2026 launch",
+        "Combines verified Q&A with retrieval from academic regulations",
         "Regulation and policy citations attached to each answer",
         "Staff review and approval workflow for low-confidence answers",
         "Quality validation through query normalization and regression tests",
@@ -985,16 +1079,16 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       slug: "pinta-ai-ax",
       tag: "Pre-Employment Client Project · AX / Automation",
       title: "Pinta AI Internal Operations AX",
-      period: "2026.07 - 2026.10",
+      period: "2026.07 - 2026.09 · pre-employment",
       description:
-        "A pre-employment internal AX initiative for Pinta AI, a U.S.-incorporated security company that observes and controls AI-agent and MCP execution. I designed recurring-work automation and moved selected workflows into cloud operations before joining as an AI Security FDE.",
-      tech: ["TypeScript", "Node.js", "PostgreSQL", "Playwright", "GCP", "LLM"],
+        "A pre-employment project covering tax-evidence collection and classification, application-document generation, and the initial sales/investment CRM. Improved exception handling through installation guidance and user feedback. Post-hire CRM improvements and cloud migration are described under Pinta AI employment.",
+      tech: ["TypeScript", "Node.js", "PostgreSQL", "Playwright", "LLM"],
       links: [{ label: "Website", url: "https://pinta.sh/" }],
       features: [
-        "Automation design and implementation for recurring finance, sales, and operations work",
-        "Document generation, validation, and data-management workflow improvements",
-        "Migration from local workflow tools to a cloud operating environment",
-        "Gradual production rollout of selected automation workflows",
+        "Matched card transactions to email receipts and classified transactions needing review",
+        "Automatically resolved unambiguous cancellations/refunds and routed uncertain cases to human review",
+        "Built application-document generation, HWPX export, and budget validation tools using company materials",
+        "Built the initial sales/investment CRM and expense dashboard and incorporated user feedback",
         "Joined Pinta AI as an AI Security FDE in October 2026 after the project collaboration",
       ],
     },
@@ -1339,16 +1433,37 @@ export const otherProjectsData: LocalizedData<Project[]> = {
 
 // 모든 프로젝트 통합 (slug로 조회용)
 export function getAllProjects(language: "ko" | "en"): Project[] {
-  const recentProjects = otherProjectsData[language].filter(
-    (project) => project.id >= 17,
+  const isKo = language === "ko";
+  const accessibility = barrierFreeProjectData[language];
+  const kioskProject: Project = {
+    id: 23,
+    slug: "barrier-free-kiosk",
+    title: accessibility.title,
+    tag: isKo ? "화이트블록 · 접근성" : "Whiteblock · Accessibility",
+    period: "2024.10 - 2025.08",
+    description: accessibility.description,
+    tech: ["Flutter", "TTS", "Kiosk"],
+    features: [
+      isKo ? "접근성 지표 47개 적합 판정" : "Met 47 accessibility criteria",
+      ...accessibility.features.flatMap((feature) => feature.items),
+    ],
+    links: [
+      { label: isKo ? "제품 소개" : "Product site", url: barrierFreeLinks.landing },
+      { label: isKo ? "사용 설명서 PDF" : "User manual PDF", url: barrierFreeLinks.manual },
+    ],
+  };
+  const projects = otherProjectsData[language];
+  const recentProjects = projects.filter(
+    (project) => project.id >= 17 && project.slug !== "pinta-agent-sdk",
   );
-  const previousProjects = otherProjectsData[language].filter(
-    (project) => project.id < 17,
+  const companyAndEarlierProjects = projects.filter(
+    (project) => project.id < 17 || project.slug === "pinta-agent-sdk",
   );
   return [
+    ...[...majorProjectsData[language]].reverse(),
     ...recentProjects,
-    ...majorProjectsData[language],
-    ...previousProjects,
+    kioskProject,
+    ...companyAndEarlierProjects,
   ];
 }
 

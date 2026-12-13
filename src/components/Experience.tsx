@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { experiencesData, experienceSectionTexts } from "@/data";
 
@@ -73,6 +74,14 @@ export default function Experience() {
                       </li>
                     ))}
                   </ul>
+                  {project.detailSlug && (
+                    <Link
+                      href={`/portfolio/${project.detailSlug}`}
+                      className="w-fit text-sm font-semibold text-[var(--accent-cyan)] hover:underline"
+                    >
+                      {language === "ko" ? "SDK 개발 사례 보기" : "View the SDK case study"}
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>

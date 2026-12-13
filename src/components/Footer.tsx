@@ -6,13 +6,13 @@ import Link from "next/link";
 const navLinksData = {
   ko: [
     { label: "경력", href: "/#experience" },
-    { label: "프로젝트", href: "/#projects" },
+    { label: "프로젝트", href: "/#selected-work" },
     { label: "기술 스택", href: "/#skills" },
     { label: "연락처", href: "/#contact" },
   ],
   en: [
     { label: "Experience", href: "/#experience" },
-    { label: "Projects", href: "/#projects" },
+    { label: "Projects", href: "/#selected-work" },
     { label: "Skills", href: "/#skills" },
     { label: "Contact", href: "/#contact" },
   ],

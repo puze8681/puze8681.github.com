@@ -47,7 +47,10 @@ export default function Hero() {
           >
             {t("hero.cta.projects")} &rarr;
           </a>
-          <ImpactCareerDownloadButton className="justify-center px-8 py-3.5 md:py-4 font-mono text-sm md:text-base" />
+          <ResumeDownloadButton
+            variant="secondary"
+            className="justify-center px-8 py-3.5 md:py-4 font-mono text-sm md:text-base"
+          />
         </div>
         <div
           className="grid max-w-2xl grid-cols-1 items-center gap-x-4 gap-y-3 px-1 sm:flex sm:flex-wrap sm:gap-x-5 sm:gap-y-2"
@@ -58,10 +61,7 @@ export default function Hero() {
               : "Document downloads and contact"
           }
         >
-          <ResumeDownloadButton
-            variant="secondary"
-            className="min-h-11 whitespace-nowrap border-0 bg-transparent text-center font-mono text-xs text-[var(--text-tertiary)] hover:bg-transparent hover:text-[var(--accent-cyan)] md:text-sm"
-          />
+          <ImpactCareerDownloadButton className="min-h-11 whitespace-nowrap border-0 bg-transparent text-center font-mono text-xs text-[var(--text-tertiary)] hover:bg-transparent hover:text-[var(--accent-cyan)] md:text-sm" />
           <PortfolioDownloadButton
             variant="secondary"
             className="min-h-11 whitespace-nowrap border-0 bg-transparent text-center font-mono text-xs text-[var(--text-tertiary)] hover:bg-transparent hover:text-[var(--accent-cyan)] md:text-sm"

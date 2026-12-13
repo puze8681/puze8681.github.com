@@ -15,8 +15,8 @@ export const profile: Profile = {
   linkedin: "https://linkedin.com/in/puze8681",
   portfolio: "https://puze8681.github.io",
   summary: {
-    ko: "모바일을 중심으로 백엔드·인프라·AI 워크플로를 연결해 온 7년차 Product Engineer입니다. 불명확한 문제를 0→1 제품으로 정의하고 출시, 고객 도입과 장기 운영까지 책임져 왔습니다. 최근 Pinta AI에 고객 PoC와 기술 연동을 담당하는 AI Security Forward Deployed Engineer로 합류했습니다.",
-    en: "A Product Engineer with 7 years of experience connecting mobile, backend, infrastructure, and AI workflows. I turn ambiguous problems into zero-to-one products and own them through launch, adoption, and long-term operations. I recently joined Pinta AI as an AI Security Forward Deployed Engineer focused on customer PoCs and technical integrations.",
+    ko: "모바일 앱을 중심으로 7년간 제품을 개발하며 첫 출시부터 고객 도입과 운영까지 맡아 왔습니다. 현재 Pinta AI에서 Forward Deployed Engineer로 고객사의 기술 도입 전반을 담당합니다.",
+    en: "I have seven years of experience building products with a focus on mobile apps, from first launch to customer rollout and ongoing operations. As a Forward Deployed Engineer at Pinta AI, I own the technical work for customer adoption, from requirements and integration through validation and rollout.",
   },
 };
 

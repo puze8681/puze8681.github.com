@@ -6,7 +6,7 @@ import { siteUrl } from "@/lib/siteMetadata";
 export const metadata: Metadata = {
   title: "박태준 | Forward Deployed Engineer · Product Engineer",
   description:
-    "Pinta AI에 AI 보안 제품의 고객 PoC·연동·검증을 담당하는 Forward Deployed Engineer로 합류했습니다. 7년간 모바일을 중심으로 제품 전반을 연결해 왔습니다.",
+    "모바일부터 웹·백엔드·인프라까지 개발해 온 7년 차 엔지니어. Pinta AI의 Forward Deployed Engineer로 고객사의 기술 도입 전반을 담당합니다.",
   keywords: [
     "박태준",
     "개발자",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     siteName: "박태준 포트폴리오",
     title: "박태준 | Forward Deployed Engineer · Product Engineer",
     description:
-      "Pinta AI에 AI 보안 제품의 고객 PoC·연동·검증을 담당하는 Forward Deployed Engineer로 합류했습니다. 모바일부터 AI·인프라까지 제품 전반을 연결합니다.",
+      "모바일부터 웹·백엔드·인프라까지 개발해 온 엔지니어. 현재 Pinta AI에서 FDE로 고객사의 기술 도입 전반을 담당합니다.",
     images: [
       {
         url: "/images/profile/profile1.webp",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "박태준 | Forward Deployed Engineer · Product Engineer",
     description:
-      "Pinta AI의 Forward Deployed Engineer이자 7년차 Product Engineer.",
+      "Pinta AI의 Forward Deployed Engineer이자 7년 차 Product Engineer.",
     images: ["/images/profile/profile1.webp"],
   },
   robots: {

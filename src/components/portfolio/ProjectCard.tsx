@@ -8,7 +8,7 @@ import { Project } from "@/data/types";
 interface ProjectCardProps {
   project: Project;
   language: "ko" | "en";
-  headingTag: "h2" | "h4";
+  headingTag: "h2" | "h3";
 }
 
 export default function ProjectCard({

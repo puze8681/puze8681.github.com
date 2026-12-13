@@ -24,6 +24,7 @@ export interface ExperienceProject {
   period: string;
   description: string;
   tasks: string[];
+  detailSlug?: string;
 }
 
 export interface Experience {

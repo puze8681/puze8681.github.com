@@ -114,13 +114,6 @@ const styles = StyleSheet.create({
     lineHeight: 1.35,
   },
   cardText: { fontSize: 7.8, color: "#475569", lineHeight: 1.58 },
-  selected: {
-    width: "48.9%",
-    padding: 10,
-    backgroundColor: "#ECFEFF",
-    borderRadius: 3,
-  },
-  selectedMeta: { fontSize: 7.2, color: "#0891B2", marginBottom: 4 },
   timelineItem: { flexDirection: "row", marginBottom: 7 },
   timelinePeriod: { width: 100, fontSize: 7.7, color: "#64748B" },
   timelineCompany: {
@@ -252,7 +245,7 @@ const content = {
   ko: {
     title: "성과 기반 경력기술서",
     intro:
-      "모바일 제품에서 쌓은 0→1 출시·고객 도입·장기 운영 경험을 바탕으로, 최근 Pinta AI에 합류해 AI 보안 제품의 고객 배포와 검증을 맡기 시작했습니다.",
+      profile.summary.ko,
     metrics: [
       ["7년", "제품 개발 경력"],
       ["FDE", "현재 역할"],
@@ -261,8 +254,8 @@ const content = {
     ],
     capabilities: [
       [
-        "고객 배포와 기술 검증",
-        "고객 환경의 PoC 성공 기준, 기술 연동과 검증 시나리오를 설계하고 현장 요구를 제품으로 연결합니다.",
+        "고객 기술 도입",
+        "고객 요구 파악부터 기술 연동·검증·배포까지 도입 전반을 담당하고 현장의 요구를 제품에 반영합니다.",
       ],
       [
         "모바일 제품 오너십",
@@ -277,69 +270,81 @@ const content = {
         "웹·백엔드·인프라·AI와 현장 장비를 문제 해결에 필요한 범위까지 연결합니다.",
       ],
     ],
-    selected: [
-      [
-        "헤이링 AI",
-        "회사 프로젝트",
-        "모바일 CI/CD, 학습 기능, 예약 통화 처리 인프라 개선 설계",
-      ],
-      [
-        "잇츠미·잇츠밀",
-        "핵심 성장 사례",
-        "0→1 출시에서 13개 대학 운영과 흑자 전환까지",
-      ],
-      [
-        "한국외대 AI 챗봇",
-        "외부 프로젝트",
-        "구조적 RAG와 근거 인용, 2026년 9월 오픈 2주차 DAU 약 80명·하루 질문 약 300건",
-      ],
-      [
-        "댓츠원 DX 플랫폼",
-        "외부 프로젝트",
-        "관리자 웹·학생용 PWA·내부 키오스크와 상담 업무의 AI 전환",
-      ],
-    ],
     labels: {
       context: "배경과 과제",
       role: "책임 범위",
       actions: "주요 실행",
       result: "성과 및 현재 상태",
       career: "회사별 경력",
-      selected: "대표 사례",
     },
     companies: [
       {
         name: "Pinta AI",
         period: "2026.10.12 - 현재",
-        role: "AI Security Forward Deployed Engineer",
+        role: "Forward Deployed Engineer (AI Security)",
         summary:
-          "AI 에이전트의 도구 호출과 데이터 접근을 실행 단위로 추적하고 위험한 동작을 탐지·차단하는 보안 제품을 고객 환경에 배포하고 검증하는 역할로 합류했습니다.",
+          "고객사의 기술 도입 전반을 담당합니다. 기업 미팅에서 적용 범위와 검증 항목을 구체화해 PoC와 협력을 제안했습니다. 고객 PoC용 Python SDK를 개발하고 Pinta 운영 환경에 배포했습니다.",
         cases: [
           {
-            title: "고객 환경 PoC 설계와 기술 연동",
+            title: "Python AgentRunner SDK 개발과 운영 배포",
             period: "2026.10.12 - 현재",
             context:
-              "고객 보안팀이 실제 환경에서 에이전트의 실행을 관찰하고 탐지·차단 효과와 정상 업무 영향을 검증할 수 있어야 합니다.",
-            role: "PoC 성공 기준과 검증 시나리오를 정의하고, 수집 서버 배치부터 에이전트 트래픽 연동과 탐지 룰 튜닝까지 책임지는 역할입니다.",
+              "고객의 Python AgentRunner 환경에서 실행을 기록하고, Pinta 정책으로 도구 실행을 제어할 SDK 연동이 필요했습니다.",
+            role: "고객 샘플 실행 환경과 SDK 개발, 백엔드·운영 콘솔 연동, 배포 검증과 고객 설치 안내를 담당했습니다.",
             actions: [
-              "고객 인프라·보안 요구 파악",
-              "수집 서버·에이전트 트래픽·탐지 룰 연동",
-              "탐지 근거·오탐·성능에 대한 기술 검증",
+              "모델·도구 호출 기록, 마스킹, 실행 전 정책 판정·차단 구현",
+              "일반 응답·스트리밍과 탐지·차단 결과 표시 검증",
+              "고객 제보 기반 합성 입력 6건을 SDK 3개 버전에서 비교하고 개선판 병합",
             ],
-            result: "2026.10.12 합류 · 고객 배포와 검증 책임 수행 시작",
+            result: "11월 17~18일 Pinta 운영 환경 반영 확인. 콘솔 3개 화면 연동, 고객에게 SDK 전달, 개선판 설치 후 테스트 92건 통과",
           },
           {
-            title: "현장 발견을 제품과 탐지 로직으로 연결",
+            title: "기업 접점 발굴과 PoC·협력 제안",
             period: "2026.10.12 - 현재",
             context:
-              "AI 에이전트와 MCP 생태계는 빠르게 변하고, 고객별 IdP·보안 스택·배포 환경에서 새로운 연동 문제와 위험 패턴이 나타납니다.",
-            role: "새로운 에이전트·MCP와 공개 보안 사고를 직접 재현하고, 현장에서 반복되는 막힘을 엔지니어링이 실행할 수 있는 형태로 정리합니다.",
+              "기업과의 첫 미팅에서 보안 요구를 파악하고, 고객 실무팀이 제품 적용 범위를 검토할 수 있는 자료를 마련해야 했습니다.",
+            role: "사업협력 프로그램 지원부터 기업 조사, 미팅과 후속 제안을 맡았습니다. 확인한 요구를 PoC 검증 항목과 파트너 연동 범위로 정리했습니다.",
             actions: [
-              "런타임 텔레메트리와 이상 실행 패턴 조사",
-              "IdP·보안 스택·배포 파이프라인 연동 문제 해결",
-              "탐지 로직과 제품 우선순위로 피드백",
+              "오피스아워에 지원해 선정된 뒤 금융사 미팅, NDA 조율, 협력제안서와 실무팀용 기술 소개서 전달",
+              "COMEUP 기업 조사와 매칭 신청, 미팅 후 5개 기업에 맞춤 자료와 데모·담당팀 연결 등 제안 전달",
+              "제조업 고객 현장 미팅 후 4주 PoC 검증 범위 제안, 보안 파트너 연동안 작성",
             ],
-            result: "고객 현장·기술 리서치·제품 로드맵을 연결하는 FDE 역할",
+            result: "2026년 12월 12일 기준 제안서 전달, 고객 검토와 후속 미팅 조율 단계. 금융사 실무팀 연결 요청",
+          },
+          {
+            title: "영업·투자 CRM 개편과 거래 이력 정비",
+            period: "2026.10 - 현재",
+            context: "메일·미팅·일정에 흩어진 고객 이력과 후속 업무를 거래별로 연결하고 기회 등록 기준을 적용해야 했습니다.",
+            role: "입사 전 CRM을 확장해 자료 수집·분류·검토, 회사 원장 연결과 거래·후속 업무 등록 흐름을 개편·배포했습니다.",
+            actions: [
+              "원장 정합성, 모바일·필터와 고객별 진행 화면 개선",
+              "기업 44곳의 이력을 검토해 영업 기회 10건을 신규 등록하고 32곳을 추가 검토 대상으로 분류",
+              "영업·투자·운영 접속 환경과 회사 로그인·사용 가이드 정비",
+            ],
+            result: "2026.11.01 기준 12건 중 기존 2건·신규 등록 10건 · 고객 접점과 후속 업무를 CRM에서 확인 가능",
+          },
+          {
+            title: "한영 블로그 이전과 검수·발행 절차 구축",
+            period: "2026.11 - 현재",
+            context: "회사 사이트 안에서 콘텐츠를 제공하면서 기존 공유 링크와 발행 전 팀 검수 절차를 유지해야 했습니다.",
+            role: "Ghost 공개 글 이전, 링크·RSS·언어 이동 처리와 초안·미리보기·Slack 승인 흐름을 구현했습니다.",
+            actions: [
+              "한영 공개 글 32개 이전과 리디렉션 대상 60개 검증",
+              "기존 뉴스레터 링크·구독 해지 경로 복구",
+              "비공개 미리보기·Slack 검수와 발행 승인 연결",
+            ],
+            result: "회사 사이트 내 한영 블로그 운영 · 발행 전 검수·승인 가능 · 기술 글 3주제를 한영 원고 6개로 반영",
+          },
+          {
+            title: "Windows 원격접속 환경 이전",
+            period: "2026.12.02 전환 완료",
+            context: "사내 Windows 업무를 실물 PC로 이전하며 Mac 사용자의 원격접속과 사용자 간 접속 인계를 지원해야 했습니다.",
+            role: "macOS용 원격접속 앱 개발, 초기 설치 검증, 연결 진단·재접속·인계 기능과 사용 문서를 담당했습니다.",
+            actions: [
+              "실물 Windows PC로 접속 환경 이전",
+              "새 Mac에서 설치·접속 검증 후 팀에 사용법 공유",
+            ],
+            result: "기존 Windows 업무 환경 이전 · 2026.12.02 클라우드 Windows VM 1대 종료",
           },
         ],
       },
@@ -361,7 +366,7 @@ const content = {
               "반복 작업과 대기 구간 축소",
               "팀의 검증·배포 흐름 표준화",
             ],
-            result: "빌드 시간 21분대 → 6분대 · 약 71% 단축",
+            result: "모바일 빌드 시간 21분대 → 6분대",
           },
           {
             title: "영어 중심 학습 경험을 일본어까지 확장",
@@ -411,7 +416,7 @@ const content = {
               "대학별 요구사항을 공통 제품 구조에 반영",
             ],
             result:
-              "2개월 내 출시 · 한국외대 첫 고객 · 잇츠미·잇츠밀 통합 기준 13개 대학",
+              "2개월 내 출시 · 한국외대 첫 고객 · 2026년 2월 기준 두 제품 도입 대학 13곳",
           },
           {
             title: "잇츠밀 - 외부 연동 과제를 자체 제품으로 전환",
@@ -425,7 +430,7 @@ const content = {
               "배포 자동화와 오류 추적",
             ],
             result:
-              "0→1 자체 제품 · 통합 기준 13개 대학 · 100+ 매장 · 300+ 기기 · 흑자 전환 시점까지 개발·운영",
+              "2025년 여름 기준 도입 매장 100곳 이상, 설치 기기 300대 이상 · 흑자 전환 시점까지 개발·운영",
           },
         ],
       },
@@ -478,22 +483,22 @@ const content = {
     ],
     external: [
       [
-        "댓츠원 DX 플랫폼",
-        "2026.05 - 2026.10 예정",
-        "입시 컨설팅랩의 관리자 웹·학생용 PWA·내부 키오스크를 통합 구축하고 상담의 AI 전환을 진행",
-        "3개 채널 통합 구축 진행 · 2026.10 마무리 예정",
+        "댓츠원 면접 AI",
+        "2026.10 - 현재",
+        "생활기록부 기반 질문, 음성·텍스트 답변, 피드백과 PDF 리포트를 제공하는 서비스를 개발하고 Cloud Run에서 운영",
+        "화면을 새로 불러와도 작성 중인 답변을 보존하고, 결과 저장 실패 시 복구할 수 있도록 개선",
+      ],
+      [
+        "댓츠원 입시 운영 DX 플랫폼",
+        "2026.05 - 2026.10",
+        "입시 컨설팅랩의 관리자 웹·학생용 PWA·내부 키오스크를 설계·개발",
+        "학생·출결·좌석·학습 리포트를 한곳에서 관리하고, 학생 상담에 AI 보조 기능을 도입",
       ],
       [
         "한국외대 AI 학사 챗봇",
         "2026.08 - 현재 · 2026.09 PoC",
-        "구조적 RAG, 근거 인용과 검증·회귀 테스트 기반 품질 체계 구축",
-        "2026.09 오픈 2주차 DAU 약 80명 · 하루 질문 약 300건 · PoC 진행 중",
-      ],
-      [
-        "Pinta AI 내부 운영 AX",
-        "2026.07 - 2026.10 · 합류 전",
-        "반복 운영 업무의 자동화 설계·구축과 클라우드 운영 전환",
-        "일부 워크플로우를 운영 환경으로 이관 · 이후 FDE로 합류",
+        "학칙 조항 검색과 출처 표시를 구현하고 회귀 테스트로 답변 품질을 검증",
+        "2026년 9월 공개 2주 차 기준 일일 활성 사용자 약 80명, 하루 질문 약 300건 · PoC 진행 중",
       ],
       [
         "레인타운쿠폰",
@@ -506,7 +511,7 @@ const content = {
   en: {
     title: "Impact Career Profile",
     intro:
-      "After seven years of zero-to-one delivery, customer adoption, and long-term product operations, I recently joined Pinta AI to begin deploying and validating AI security products in customer environments.",
+      profile.summary.en,
     metrics: [
       ["7 years", "Product engineering"],
       ["FDE", "Current role"],
@@ -515,8 +520,8 @@ const content = {
     ],
     capabilities: [
       [
-        "Customer deployment and validation",
-        "Define PoC success criteria, technical integrations, and validation scenarios, then turn field findings into product signals.",
+        "Technical customer adoption",
+        "Own requirements, integration, validation and deployment across the adoption process, and feed customer needs back into the product.",
       ],
       [
         "Mobile product ownership",
@@ -531,71 +536,83 @@ const content = {
         "Connect web, backend, infrastructure, AI, and field hardware as the product problem requires.",
       ],
     ],
-    selected: [
-      [
-        "Heyring AI",
-        "Company project",
-        "Mobile CI/CD, learning features, and scheduled-call infrastructure redesign",
-      ],
-      [
-        "ItsMe · ItsMeal",
-        "Core growth case",
-        "From zero-to-one launch to 13 universities and profitability",
-      ],
-      [
-        "HUFS AI Chatbot",
-        "Client project",
-        "Structural RAG and citations, with about 80 DAU and 300 daily questions in week two after the September 2026 launch",
-      ],
-      [
-        "That'sOne DX Platform",
-        "Client project",
-        "Admin web, student PWA, internal kiosk, and an AI-assisted consulting workflow",
-      ],
-    ],
     labels: {
       context: "Context and Challenge",
       role: "Scope and Ownership",
       actions: "Key Actions",
       result: "Outcomes / Current Status",
       career: "Career by Company",
-      selected: "Selected Cases",
     },
     companies: [
       {
         name: "Pinta AI",
         period: "2026.10.12 - Present",
-        role: "AI Security Forward Deployed Engineer",
+        role: "Forward Deployed Engineer (AI Security)",
         summary:
-          "Joined to deploy and validate a security product that traces AI-agent tool calls and data access at runtime and detects or blocks risky behavior in customer environments.",
+          "Lead the technical work for customer adoption. Turned company meetings into proposals with integration scopes and validation criteria. Built a Python SDK for a customer proof of concept and deployed it to Pinta production.",
         cases: [
           {
-            title: "Customer PoC design and technical integration",
+            title: "Python AgentRunner SDK and Production Deployment",
             period: "2026.10.12 - Present",
             context:
-              "Security teams need to observe agent execution and validate detection, blocking, and impact on legitimate work in their own environments.",
-            role: "Own PoC success criteria and validation scenarios from collector deployment through agent-traffic integration and detection-rule tuning.",
+              "The customer's Python AgentRunner needed SDK integration to record execution and control tools through Pinta policies.",
+            role: "Owned the sample test environment, SDK implementation, backend/console integration, deployment validation, and installation guidance.",
             actions: [
-              "Map customer infrastructure and security requirements",
-              "Integrate collectors, agent traffic, and detection rules",
-              "Validate evidence, false positives, and performance",
+              "Built model/tool-call recording, masking, policy evaluation and blocking",
+              "Validated regular/streaming responses and observed versus blocked console states",
+              "Compared six synthetic customer-reported cases across three SDK versions and merged fixes",
             ],
             result:
-              "Joined on Oct 12, 2026 · beginning ownership of customer deployment and validation",
+              "Verified the Pinta production deployment on Nov 17–18 across three console views. Delivered the SDK to the customer. The updated package passed 92 tests after installation.",
           },
           {
-            title: "Turn field findings into product and detection logic",
+            title: "Enterprise Outreach and Technical Proposals",
             period: "2026.10.12 - Present",
             context:
-              "Fast-moving agent and MCP ecosystems create new risks and customer-specific integration problems across IdPs, security stacks, and deployment pipelines.",
-            role: "Reproduce new agents, MCP behavior, and public incidents, then structure recurring field blockers into actionable engineering input.",
+              "Companies needed a clear integration scope and validation criteria to evaluate the product after initial meetings.",
+            role: "Applied to matchmaking programs, researched companies, and handled meetings and follow-ups. Defined PoC validation criteria and partner integration scope from their requirements.",
             actions: [
-              "Investigate runtime telemetry and anomalous execution",
-              "Resolve IdP, security-stack, and pipeline integrations",
-              "Feed findings into detection logic and product priorities",
+              "Selected for office hours. Met with a financial services firm, coordinated the NDA, and sent a partnership proposal and technical brief",
+              "Researched COMEUP participants, requested meetings, and sent five companies tailored follow-ups proposing demos or team introductions",
+              "Proposed a four-week PoC after a manufacturing-site meeting and drafted a security partner integration plan",
             ],
             result:
-              "FDE scope connecting customer fieldwork, technical research, and product direction",
+              "As of Dec 12, 2026, proposals were delivered and under review, with follow-up meetings being arranged. Requested an introduction to the financial firm's implementation team",
+          },
+          {
+            title: "Sales/Investment CRM and Account Reconciliation",
+            period: "2026.10 - Present",
+            context: "Customer history and follow-ups were spread across emails, meetings, and calendars and needed consistent opportunity criteria.",
+            role: "Extended the pre-employment CRM with data collection, review, account matching, deal stages, and follow-up workflows.",
+            actions: [
+              "Improved account consistency, mobile views, filters, and deal progress",
+              "Reviewed 44 company records, added 10 new opportunities, and flagged 32 companies for further review",
+              "Configured sales/investment/operations access, company login, and guides",
+            ],
+            result: "Nov 1, 2026 snapshot: two existing and ten newly registered opportunities · linked evidence and follow-up tasks",
+          },
+          {
+            title: "Bilingual Blog Migration and Publishing Approval",
+            period: "2026.11 - Present",
+            context: "Company-site publishing needed to preserve shared links and support team review before publication.",
+            role: "Migrated Ghost content and implemented redirects, RSS, language links, private previews, and Slack approval.",
+            actions: [
+              "Migrated 32 Korean/English posts and verified 60 redirect targets",
+              "Restored newsletter links and unsubscribe paths",
+              "Connected private previews to Slack review and publishing approval",
+            ],
+            result: "Bilingual company-site blog with review/approval · three technical topics published as six Korean/English articles",
+          },
+          {
+            title: "Windows Remote-access Migration",
+            period: "Migration completed 2026.12.02",
+            context: "Moving Windows work to a physical PC required remote access and session handoff for Mac users.",
+            role: "Built a macOS client with installation guidance, connection diagnostics, reconnection, and session handoff.",
+            actions: [
+              "Moved remote access to a physical Windows PC",
+              "Validated installation on a new Mac and shared team instructions",
+            ],
+            result: "Windows work environment migrated · one cloud Windows VM shut down Dec 2, 2026",
           },
         ],
       },
@@ -604,7 +621,7 @@ const content = {
         period: "2026.07 - 2026.09",
         role: "Product Engineer · Heyring AI",
         summary:
-          "I worked across Flutter mobile, learning features, the delivery pipeline, and scheduled-call infrastructure redesign for an AI phone-based language-learning product.",
+          "I shipped learning features in the Flutter app, improved the mobile build pipeline, and designed a new architecture for scheduled calls.",
         cases: [
           {
             title: "Mobile CI/CD and build improvement",
@@ -616,7 +633,7 @@ const content = {
               "Automated Flutter build and delivery",
               "Cut repeated work and standardized verification",
             ],
-            result: "21 minutes → 6 minutes · about 71% less build time",
+            result: "Mobile build time: about 21 minutes to about 6 minutes",
           },
           {
             title: "Expanded learning from English to Japanese",
@@ -631,7 +648,7 @@ const content = {
             result: "Expanded language support and personal learning data",
           },
           {
-            title: "Scheduled-call infrastructure redesign",
+            title: "Design for scheduled-call processing",
             period: "2026.07 - 2026.09",
             context:
               "The API and scheduled-call jobs shared one EC2 instance; connection limits delayed execution.",
@@ -664,7 +681,7 @@ const content = {
               "Absorbed university needs into a shared product",
             ],
             result:
-              "Launched in two months · HUFS as first customer · 13 universities combined with ItsMeal",
+              "Launched in two months · HUFS as first customer · 13 universities across both products by February 2026",
           },
           {
             title: "ItsMeal - turned integration into an in-house product",
@@ -678,7 +695,7 @@ const content = {
               "Delivery automation and error tracking",
             ],
             result:
-              "Zero-to-one product · 13 universities combined · 100+ stores · 300+ devices · owned development through the point of profitability",
+              "100+ stores and 300+ installed devices in summer 2025 · owned core development and operations through profitability",
           },
         ],
       },
@@ -731,22 +748,22 @@ const content = {
     ],
     external: [
       [
-        "That'sOne DX Platform",
-        "2026.05 - planned 2026.10",
-        "Building an integrated admin web app, student PWA, and kiosk while converting consulting into an AI workflow",
-        "Three-channel platform in progress · planned to close in Oct 2026",
+        "That'sOne AI Interview Practice",
+        "2026.10 - Present",
+        "Built and operate a Cloud Run app that uses school records to generate practice questions and provides feedback and PDF reports",
+        "Preserved draft answers during refreshes and improved recovery after failed saves",
+      ],
+      [
+        "That'sOne Admissions Operations Platform",
+        "2026.05 - 2026.10",
+        "Designed and built the lab's admin site, student PWA, and kiosk",
+        "Unified student, attendance, seating, and learning records and added AI-assisted counseling",
       ],
       [
         "HUFS AI Academic Chatbot",
         "2026.08 - Present · PoC since 2026.09",
-        "Built structural RAG, citations, validation, and regression quality systems",
+        "Built regulation retrieval and citations. Validated answers with regression tests",
         "About 80 DAU · about 300 daily questions in week two after the Sep 2026 launch · PoC ongoing",
-      ],
-      [
-        "Pinta AI Operations AX",
-        "2026.07 - 2026.10 · pre-employment",
-        "Designed automation for recurring operations and cloud execution",
-        "Moved selected workflows into operations · later joined as FDE",
       ],
       [
         "Raintown Coupon",
@@ -893,13 +910,11 @@ export default function ImpactCareerDocument({
           ["2026.10.12 - 현재", "Pinta AI", "AI Security FDE"],
           ["2026.07 - 2026.09", "하이퍼노바", "Product Engineer"],
           ["2021.12 - 2026.02", "화이트블록", "Developer"],
-          ["2021.02 - 2021.12", "로플랫", "Software Engineer"],
         ]
       : [
           ["2026.10.12 - Present", "Pinta AI", "AI Security FDE"],
           ["2026.07 - 2026.09", "Hypernova", "Product Engineer"],
           ["2021.12 - 2026.02", "Whiteblock", "Developer"],
-          ["2021.02 - 2021.12", "Loplat", "Software Engineer"],
         ];
   return (
     <Document
@@ -912,8 +927,8 @@ export default function ImpactCareerDocument({
           eyebrow={t.title}
           title={
             language === "ko"
-              ? "핵심 역량과 대표 사례"
-              : "Capabilities and Selected Cases"
+              ? "핵심 역량"
+              : "Core Capabilities"
           }
           intro={t.intro}
         />
@@ -934,18 +949,6 @@ export default function ImpactCareerDocument({
           ))}
         </View>
         <Text style={[styles.sectionTitle, { marginTop: 16 }]}>
-          {t.labels.selected}
-        </Text>
-        <View style={styles.grid}>
-          {t.selected.map(([title, meta, text]) => (
-            <View key={title} style={styles.selected} wrap={false}>
-              <Text style={styles.cardTitle}>{title}</Text>
-              <Text style={styles.selectedMeta}>{meta}</Text>
-              <Text style={styles.cardText}>{text}</Text>
-            </View>
-          ))}
-        </View>
-        <Text style={[styles.sectionTitle, { marginTop: 16 }]}>
           {t.labels.career}
         </Text>
         {career.map(([period, company, role]) => (
@@ -955,11 +958,59 @@ export default function ImpactCareerDocument({
             <Text style={styles.timelineRole}>{role}</Text>
           </View>
         ))}
+        {t.previous.map(([name, period, role, text]) => (
+          <View key={name} style={styles.timelineItem}>
+            <Text style={styles.timelinePeriod}>{period}</Text>
+            <Text style={styles.timelineCompany}>{name}</Text>
+            <View style={{ flex: 1 }}>
+              <Text style={styles.timelineRole}>{role}</Text>
+              <Text style={styles.cardText}>{text}</Text>
+            </View>
+          </View>
+        ))}
         <Footer language={language} />
       </Page>
       <Page size="A4" style={styles.page}>
         <Header language={language} />
-        <CompanyHeader company={t.companies[1]} index="01" />
+        <CompanyHeader company={t.companies[0]} index="01" />
+        {t.companies[0].cases.slice(0, 2).map((item) => (
+          <ProjectCase key={item.title} item={item} labels={t.labels} />
+        ))}
+        <Footer language={language} />
+      </Page>
+      <Page size="A4" style={styles.page}>
+        <Header language={language} />
+        <Heading
+          eyebrow="COMPANY 01"
+          title={language === "ko" ? "Pinta AI · 운영 시스템 개선" : "Pinta AI · Operational Systems"}
+          intro={language === "ko"
+            ? "합류 전에는 증빙 분류·서류 검산 도구와 초기 CRM을 구축했습니다. 합류 후에는 CRM을 개편하고 콘텐츠 발행과 사내 접속 환경을 개선했습니다."
+            : "Before joining, I built tools for classifying records and checking application documents, along with the initial CRM. After joining, I expanded the CRM and improved publishing and internal access."}
+        />
+        <ProjectCase item={t.companies[0].cases[2]} labels={t.labels} />
+        <View style={styles.grid}>
+          {t.companies[0].cases.slice(3).map(({ title, period, role, result }) => (
+            <Compact
+              key={title}
+              item={[title, period, role, result]}
+              roleLabel={t.labels.role}
+              resultLabel={t.labels.result}
+            />
+          ))}
+        </View>
+        <Text style={[styles.sectionTitle, { marginTop: 12 }]}>
+          {language === "ko" ? "샌프란시스코 출장" : "San Francisco Business Trip"}
+        </Text>
+        <Text style={styles.body}>
+          {language === "ko"
+            ? "AI 에이전트·애플리케이션 보안 컨퍼런스에 참석하고 출장 종료 보고서를 제출했습니다."
+            : "Attended conferences on AI agents and application security and submitted a post-trip report."}
+        </Text>
+        <Footer language={language} />
+      </Page>
+      <Page size="A4" style={styles.page}>
+        <Header language={language} />
+        <CompanyHeader company={t.companies[1]} index="02" />
         {t.companies[1].cases.map((item) => (
           <ProjectCase key={item.title} item={item} labels={t.labels} />
         ))}
@@ -967,7 +1018,7 @@ export default function ImpactCareerDocument({
       </Page>
       <Page size="A4" style={styles.page}>
         <Header language={language} />
-        <CompanyHeader company={t.companies[2]} index="02" />
+        <CompanyHeader company={t.companies[2]} index="03" />
         {t.companies[2].cases.map((item) => (
           <ProjectCase key={item.title} item={item} labels={t.labels} />
         ))}
@@ -977,7 +1028,7 @@ export default function ImpactCareerDocument({
         <Header language={language} />
         <Heading
           eyebrow={
-            language === "ko" ? "COMPANY 02 · 계속" : "COMPANY 02 · CONTINUED"
+            language === "ko" ? "COMPANY 03 · 계속" : "COMPANY 03 · CONTINUED"
           }
           title={
             language === "ko"
@@ -1005,38 +1056,12 @@ export default function ImpactCareerDocument({
       <Page size="A4" style={styles.page}>
         <Header language={language} />
         <Heading
-          eyebrow={
-            language === "ko"
-              ? "이전 경력과 외부 프로젝트"
-              : "PREVIOUS EXPERIENCE & CLIENT PROJECTS"
-          }
-          title={
-            language === "ko"
-              ? "모바일 제품의 기반에서 DX·AX까지"
-              : "From Mobile Foundations to DX and AX"
-          }
-          intro={
-            language === "ko"
-              ? "Android 제품 전체를 맡은 초기 경험에서 모바일·서버 운영으로 범위를 넓혔고, 현재는 고객의 반복 업무를 웹·앱·키오스크와 AI 시스템으로 전환합니다."
-              : "Grew from sole ownership of Android products into mobile/server operations and now transform client workflows through web, mobile, kiosks, and AI."
-          }
+          eyebrow={language === "ko" ? "외부 프로젝트" : "CLIENT PROJECTS"}
+          title={language === "ko" ? "교육·지역 매장 서비스" : "Education and Local Commerce"}
+          intro={language === "ko"
+            ? "교육과 지역 매장 운영에 쓰이는 웹·앱·AI 서비스를 개발하고 운영했습니다."
+            : "Built and operated web, mobile, and AI products for education and local commerce."}
         />
-        <Text style={styles.sectionTitle}>
-          {language === "ko" ? "이전 회사 경력" : "Previous Company Experience"}
-        </Text>
-        {t.previous.map(([name, period, role, text]) => (
-          <View key={name} style={styles.timelineItem}>
-            <Text style={styles.timelinePeriod}>{period}</Text>
-            <Text style={styles.timelineCompany}>{name}</Text>
-            <View style={{ flex: 1 }}>
-              <Text style={styles.timelineRole}>{role}</Text>
-              <Text style={styles.cardText}>{text}</Text>
-            </View>
-          </View>
-        ))}
-        <Text style={[styles.sectionTitle, { marginTop: 12 }]}>
-          {language === "ko" ? "외부 프로젝트" : "Client Projects"}
-        </Text>
         <View style={styles.grid}>
           {t.external.map((item) => (
             <Compact
@@ -1062,12 +1087,6 @@ export default function ImpactCareerDocument({
               ? "한국외국어대학교 컴퓨터공학부 재학 중 · 소프트웨어 마에스트로 9기"
               : "Hankuk University of Foreign Studies, Division of Computer Engineering · Software Maestro, 9th Cohort"}
           </Text>
-          <Link
-            style={[styles.body, styles.link]}
-            src="https://chat.hufs.ac.kr/"
-          >
-            chat.hufs.ac.kr
-          </Link>
         </View>
         <Footer language={language} />
       </Page>

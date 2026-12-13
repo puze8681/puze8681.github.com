@@ -32,13 +32,13 @@ const translations: Record<Language, Record<string, string>> = {
     // Hero
     "hero.badge": "Forward Deployed Engineer · Product Engineer",
     "hero.name": "박태준",
-    "hero.description1": "고객 환경의 복잡한 문제를",
+    "hero.description1": "고객이 현장에서 겪는 문제를",
     "hero.description2":
-      "실제로 운영되는 제품과 배포로 연결하는 엔지니어입니다.",
+      "제품으로 해결하고 출시와 운영까지 맡는 엔지니어입니다.",
     "hero.description3":
-      "7년간 모바일 제품을 중심으로 웹·백엔드·인프라·AI/AX를 다뤘고,",
+      "7년간 모바일을 중심으로 웹·백엔드·인프라·AI를 다뤘습니다.",
     "hero.description4":
-      "Pinta AI에 고객 PoC·연동·검증을 담당하는 AI Security FDE로 합류했습니다.",
+      "현재 Pinta AI에서 FDE로 고객사의 기술 도입 전반을 담당합니다.",
     "hero.cta.projects": "대표 작업 보기",
     "hero.cta.contact": "연락하기",
 
@@ -119,12 +119,12 @@ const translations: Record<Language, Record<string, string>> = {
     // Hero
     "hero.badge": "Forward Deployed Engineer · Product Engineer",
     "hero.name": "Taejun Park",
-    "hero.description1": "I turn complex problems in customer environments",
-    "hero.description2": "into products and deployments that work in practice.",
+    "hero.description1": "I build products that solve real customer problems",
+    "hero.description2": "and take them from launch through day-to-day operations.",
     "hero.description3":
-      "Across 7 years, I have connected mobile, web, backend, infrastructure, and AI/AX,",
+      "I have seven years of experience across mobile, web, backend, infrastructure, and AI.",
     "hero.description4":
-      "and recently joined Pinta AI as an AI Security FDE focused on customer PoCs and integrations.",
+      "At Pinta AI, I lead the technical work for customer adoption as a Forward Deployed Engineer.",
     "hero.cta.projects": "View Selected Work",
     "hero.cta.contact": "Contact Me",
 

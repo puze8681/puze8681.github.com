@@ -49,7 +49,6 @@ const styles = StyleSheet.create({
     backgroundColor: "#0F172A",
     color: "#FFFFFF",
   },
-  coverEyebrow: { fontSize: 9, color: "#67E8F9", marginBottom: 18 },
   coverName: {
     fontSize: 34,
     fontWeight: 700,
@@ -148,7 +147,6 @@ const styles = StyleSheet.create({
     backgroundColor: "#F1F5F9",
     borderRadius: 4,
   },
-  workNumber: { fontSize: 7.2, color: "#0891B2", marginBottom: 7 },
   workMeta: { fontSize: 7.1, color: "#64748B", marginBottom: 5 },
   resultRow: { flexDirection: "row", gap: 8, marginBottom: 16 },
   resultCard: {
@@ -258,31 +256,22 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   tags: { fontSize: 7, color: "#64748B", marginTop: 7, lineHeight: 1.5 },
-  timeline: { flexDirection: "row", marginBottom: 8 },
-  timelinePeriod: { width: 105, fontSize: 7.6, color: "#64748B" },
-  timelineCompany: {
-    width: 110,
-    fontSize: 8.5,
-    fontWeight: 700,
-    color: "#0F172A",
-  },
-  timelineRole: { flex: 1, fontSize: 7.8, color: "#475569" },
   link: { color: "#0E7490", textDecoration: "none" },
 });
 
 type Language = "ko" | "en";
 
 const ko = {
-  statement: "복잡한 문제와 아이디어를\n실제로 운영되는 제품으로 만듭니다.",
+  statement: "모바일 앱을 개발하고\n고객 도입과 운영까지 맡습니다.",
   summary:
-    "모바일을 중심으로 백엔드·인프라·AI 워크플로를 연결해 불명확한 문제를 실제 사용되는 제품으로 만들어 온 Product Engineer입니다. 최근 Pinta AI에 AI Security Forward Deployed Engineer로 합류했습니다.",
+    profile.summary.ko,
   capabilities: [
     [
-      "고객 배포와 기술 검증",
-      "PoC 성공 기준, 고객 인프라 연동과 검증 시나리오를 설계하고 현장에서 발견한 요구를 제품에 다시 반영합니다.",
+      "고객 기술 도입",
+      "고객 요구 파악부터 기술 연동·검증·배포까지 도입 전반을 담당하고 현장에서 발견한 요구를 제품에 반영합니다.",
     ],
     [
-      "모바일 제품 오너십",
+      "모바일 앱 개발·운영",
       "Flutter iOS·Android 앱의 구조, 기능, 배포와 운영 품질을 제품 단위로 책임집니다.",
     ],
     [
@@ -290,41 +279,26 @@ const ko = {
       "고객과 제품이 없는 단계에서 첫 버전을 만들고 실제 도입과 장기 운영까지 이어갑니다.",
     ],
     [
-      "제품 경계를 넘는 실행",
-      "모바일에서 끝내지 않고 웹·백엔드·인프라·AI와 현장 장비를 필요한 만큼 연결합니다.",
+      "웹·백엔드·현장 시스템 연동",
+      "웹·백엔드·인프라에 AI 기능과 결제·키오스크·프린터 등 현장 시스템을 연동합니다.",
     ],
   ],
   selected: [
-    [
-      "01",
-      "헤이링 AI",
-      "회사 프로젝트",
-      "빌드 71% 단축, 일본어 학습, 예약 통화 처리 인프라 개선 설계",
-    ],
-    [
-      "02",
-      "잇츠미·잇츠밀",
-      "성장 사례",
-      "0→1 출시에서 13개 대학 운영과 흑자 전환까지",
-    ],
-    [
-      "03",
-      "한국외대 AI 챗봇",
-      "AI/AX 사례",
-      "2026년 9월 오픈 2주차 DAU 약 80명·하루 질문 약 300건",
-    ],
+    ["잇츠미·잇츠밀", "화이트블록", "첫 출시에서 13개 대학 도입까지"],
+    ["헤이링 AI", "하이퍼노바", "빌드 21분대에서 6분대로 단축, 일본어 학습 출시"],
+    ["댓츠원 면접 AI", "외부 프로젝트", "학생용 면접 서비스 개발·운영, 답변 보존과 결과 복구 개선"],
   ],
 };
 
 const en = {
   statement:
-    "I turn complex problems and ideas\ninto products that work in real operations.",
+    "I build mobile products and support\ncustomer rollout and ongoing operations.",
   summary:
-    "A product engineer who turns ambiguous problems into working products across mobile, backend, infrastructure, and AI workflows. I recently joined Pinta AI as an AI Security Forward Deployed Engineer.",
+    profile.summary.en,
   capabilities: [
     [
-      "Deploy and validate with customers",
-      "Define PoC success criteria, integrations, and validation scenarios, then feed field findings back into the product.",
+      "Lead technical adoption",
+      "Own requirements, integration, validation and deployment across the adoption process, and feed customer needs back into the product.",
     ],
     [
       "Own the mobile product",
@@ -335,29 +309,14 @@ const en = {
       "Create the first usable version before customers exist and carry it into adoption and long-term operations.",
     ],
     [
-      "Execute across product boundaries",
-      "Extend beyond mobile into web, backend, infrastructure, AI, and field hardware when the problem requires it.",
+      "Web, backend, and hardware integration",
+      "Integrate web and backend services with AI features, payment systems, kiosks, and printers.",
     ],
   ],
   selected: [
-    [
-      "01",
-      "Heyring AI",
-      "Company project",
-      "71% less build time, Japanese learning, scheduled-call infrastructure redesign",
-    ],
-    [
-      "02",
-      "ItsMe · ItsMeal",
-      "Growth case",
-      "From zero-to-one launch to 13 universities and profitability",
-    ],
-    [
-      "03",
-      "HUFS AI Chatbot",
-      "AI/AX case",
-      "About 80 DAU and 300 daily questions in week two after the September 2026 launch",
-    ],
+    ["ItsMe and ItsMeal", "Whiteblock", "From first launch to adoption across 13 universities"],
+    ["Heyring AI", "Hypernova", "Cut build time from about 21 to 6 minutes and shipped Japanese learning"],
+    ["That'sOne AI Interview Practice", "Client project", "Built and operated the interview app and improved draft and result recovery"],
   ],
 };
 
@@ -449,9 +408,6 @@ export default function PortfolioDocument({
       author={profile.name[language]}
     >
       <Page size="A4" style={styles.cover}>
-        <Text style={styles.coverEyebrow}>
-          FORWARD DEPLOYED ENGINEER · PRODUCT ENGINEER
-        </Text>
         <Text style={styles.coverName}>{profile.name[language]}</Text>
         <Text style={styles.coverRole}>
           Forward Deployed Engineer · Product Engineer
@@ -460,16 +416,19 @@ export default function PortfolioDocument({
         <Text style={styles.coverSummary}>{t.summary}</Text>
         <View style={styles.coverBottom}>
           <View>
-            <Text style={styles.coverContact}>{profile.email}</Text>
-            <Text style={styles.coverContact}>{profile.phone}</Text>
+            <Link style={styles.coverContact} src={`mailto:${profile.email}`}>{profile.email}</Link>
+            <Link style={styles.coverContact} src={`tel:${profile.phone}`}>{profile.phone}</Link>
           </View>
           <View>
-            <Text style={[styles.coverContact, { textAlign: "right" }]}>
+            <Link style={[styles.coverContact, { textAlign: "right" }]} src={profile.portfolio ?? ""}>
               puze8681.github.io
-            </Text>
-            <Text style={[styles.coverContact, { textAlign: "right" }]}>
+            </Link>
+            <Link style={[styles.coverContact, { textAlign: "right" }]} src={profile.github}>
               github.com/puze8681
-            </Text>
+            </Link>
+            <Link style={[styles.coverContact, { textAlign: "right" }]} src={profile.linkedin ?? ""}>
+              linkedin.com/in/puze8681
+            </Link>
           </View>
         </View>
       </Page>
@@ -497,12 +456,11 @@ export default function PortfolioDocument({
           ))}
         </View>
         <Text style={[styles.sectionTitle, { marginTop: 18 }]}>
-          {isKo ? "대표 사례" : "Selected Case Studies"}
+          {isKo ? "대표 프로젝트" : "Selected Projects"}
         </Text>
         <View style={styles.grid}>
-          {t.selected.map(([number, title, meta, text]) => (
-            <View key={number} style={styles.workCard} wrap={false}>
-              <Text style={styles.workNumber}>{number}</Text>
+          {t.selected.map(([title, meta, text]) => (
+            <View key={title} style={styles.workCard} wrap={false}>
               <Text style={styles.cardTitle}>{title}</Text>
               <Text style={styles.workMeta}>{meta}</Text>
               <Text style={styles.cardText}>{text}</Text>
@@ -515,114 +473,9 @@ export default function PortfolioDocument({
       <Page size="A4" style={styles.page}>
         <Header
           section={
-            isKo ? "대표 작업 01 · 헤이링 AI" : "SELECTED WORK 01 · HEYRING AI"
-          }
-          language={language}
-        />
-        <Heading
-          eyebrow={
             isKo
-              ? "회사 프로젝트 · 2026.07 - 2026.09"
-              : "COMPANY PROJECT · 2026.07 - 2026.09"
-          }
-          title={isKo ? "헤이링(Heyring) AI" : "Heyring AI"}
-          intro={
-            isKo
-              ? "AI 튜터와의 예약 통화와 맞춤 피드백을 제공하는 언어 학습 제품에서 모바일 앱, 학습 기능, 배포 파이프라인과 예약 통화 처리 인프라의 개선 설계를 담당했습니다."
-              : "An AI phone-based language-learning product where I worked across mobile, learning features, delivery, and scheduled-call infrastructure redesign."
-          }
-        />
-        <Results
-          items={
-            isKo
-              ? [
-                  ["21분 → 6분", "모바일 빌드 시간"],
-                  ["약 71%", "빌드 대기 시간 단축"],
-                  ["영어 + 일본어", "지원 학습 언어"],
-                ]
-              : [
-                  ["21m → 6m", "Mobile build time"],
-                  ["About 71%", "Build wait reduction"],
-                  ["English + Japanese", "Learning languages"],
-                ]
-          }
-        />
-        <View style={styles.caseGrid}>
-          <View style={styles.caseCol}>
-            <Text style={styles.label}>
-              {isKo ? "문제와 역할" : "Problem and Role"}
-            </Text>
-            <Text style={styles.body}>
-              {isKo
-                ? "입사 직후 긴 모바일 빌드 과정과 영어 중심 학습 경험을 개선했습니다. 예약 통화 작업은 API와 같은 EC2에서 처리되어 커넥션 한도 때문에 실행이 지연되는 문제가 있었습니다."
-                : "Improved a long mobile build process and an English-only learning experience. Scheduled calls shared one EC2 instance with the API and hit connection limits."}
-            </Text>
-          </View>
-          <View style={styles.caseCol}>
-            <Text style={styles.label}>
-              {isKo ? "주요 실행" : "Key Actions"}
-            </Text>
-            {(isKo
-              ? [
-                  "모바일 CI/CD 적용과 빌드 병목 개선",
-                  "일본어 학습과 단어·표현 저장·복습 기능",
-                  "예약 통화 처리 책임을 단계별로 나눈 개선 구조 설계",
-                ]
-              : [
-                  "Introduced mobile CI/CD and removed build bottlenecks",
-                  "Added Japanese and save-and-review learning",
-                  "Separated responsibilities for scheduled-call processing",
-                ]
-            ).map((x) => (
-              <Text key={x} style={styles.bullet}>
-                • {x}
-              </Text>
-            ))}
-          </View>
-        </View>
-        <Text style={styles.sectionTitle}>
-          {isKo
-            ? "예약 통화 처리 개선 설계"
-            : "Scheduled-call Infrastructure Redesign"}
-        </Text>
-        <View style={styles.flow}>
-          {(isKo
-            ? [
-                ["Scheduler", "1분 주기 대상 생성"],
-                ["Dispatcher", "통화 조건 판단"],
-                ["Queue", "비동기 작업 완충"],
-                ["Worker", "실제 통화 실행"],
-              ]
-            : [
-                ["Scheduler", "Create due work"],
-                ["Dispatcher", "Evaluate calls"],
-                ["Queue", "Buffer async work"],
-                ["Worker", "Execute calls"],
-              ]
-          ).map(([a, b], i, arr) => (
-            <React.Fragment key={a}>
-              <View style={styles.flowBox}>
-                <Text style={styles.flowTitle}>{a}</Text>
-                <Text style={styles.flowText}>{b}</Text>
-              </View>
-              {i < arr.length - 1 ? <Text style={styles.arrow}>›</Text> : null}
-            </React.Fragment>
-          ))}
-        </View>
-        <Text style={styles.quote}>
-          {isKo
-            ? "구현 완료 효과가 아니라, 단일 서버 병목과 장애 전파를 줄이기 위해 역할별 책임과 적합한 관리형 서비스 조합을 설계한 작업입니다."
-            : "This is an infrastructure redesign: responsibility boundaries and managed-service choices intended to reduce bottlenecks and failure propagation."}
-        </Text>
-        <Footer language={language} />
-      </Page>
-
-      <Page size="A4" style={styles.page}>
-        <Header
-          section={
-            isKo
-              ? "대표 작업 02 · 잇츠미·잇츠밀"
-              : "SELECTED WORK 02 · ITSME & ITSMEAL"
+              ? "대표 작업 · 잇츠미·잇츠밀"
+              : "SELECTED WORK · ITSME & ITSMEAL"
           }
           language={language}
         />
@@ -630,13 +483,13 @@ export default function PortfolioDocument({
           eyebrow="ZERO TO ONE · SCALE · OPERATIONS"
           title={
             isKo
-              ? "잇츠미·잇츠밀을 하나의 성장 사례로"
-              : "ItsMe and ItsMeal as One Growth Story"
+              ? "잇츠미·잇츠밀의 출시와 대학 도입"
+              : "Launching and Scaling ItsMe and ItsMeal"
           }
           intro={
             isKo
-              ? "고객사와 매출, 운영 서비스가 없던 시점에 합류해 첫 제품을 출시하고, 예정에 없던 매장 운영 제품을 새로 만들어 13개 대학 운영과 흑자 전환 시점까지 함께했습니다."
-              : "Joined before a live service, customer, or revenue existed; launched the first product, created an unplanned store-operations product, and owned core development through 13 universities and profitability."
+              ? "고객사와 매출, 운영 중인 서비스가 없던 시기에 합류해 잇츠미를 출시하고 잇츠밀을 자체 개발했습니다. 퇴사 시점에 두 제품은 13개 대학에 도입됐고, 외부 투자 없이 흑자 전환한 시점까지 핵심 제품의 개발과 운영을 맡았습니다."
+              : "I joined before Whiteblock had a live service, customers, or revenue. I launched ItsMe and built ItsMeal in-house. The two products reached 13 universities by my departure. I managed core development and operations through the company’s transition to profitability without outside investment."
           }
         />
         <Results
@@ -644,12 +497,12 @@ export default function PortfolioDocument({
             isKo
               ? [
                   ["2개월", "잇츠미 첫 버전 출시"],
-                  ["13개", "두 제품 통합 도입 대학"],
+                  ["13개", "도입 대학 · 2026.02"],
                   ["사업 흑자 전환", "전환 시점까지 제품 개발·운영"],
                 ]
               : [
                   ["2 months", "ItsMe first launch"],
-                  ["13", "Universities combined"],
+                  ["13", "Universities · Feb 2026"],
                   ["Profitability", "Product development and operations"],
                 ]
           }
@@ -659,8 +512,8 @@ export default function PortfolioDocument({
             <Text style={styles.label}>{isKo ? "잇츠미" : "ItsMe"}</Text>
             <Text style={styles.body}>
               {isKo
-                ? "입사 후 2개월 동안 Flutter 앱의 구조와 핵심 기능을 구현해 출시했고, 한국외대의 첫 고객 도입으로 이어졌습니다. 대학별 요구사항을 공통 제품 구조로 흡수하며 장기 운영했습니다."
-                : "Built and launched the Flutter app in two months, leading to HUFS as the first customer. Absorbed university-specific needs into a shared product over long-term operations."}
+                ? "입사 후 2개월 만에 Flutter 앱을 출시했고, 한국외국어대학교가 첫 고객사가 됐습니다. 이후 대학별 요구를 공통 기능에 반영하며 제품을 운영했습니다."
+                : "I launched the Flutter app within two months. Hankuk University of Foreign Studies became the first customer. I adapted shared features to meet the needs of more universities as the service grew."}
             </Text>
           </View>
           <View style={styles.caseCol}>
@@ -689,8 +542,8 @@ export default function PortfolioDocument({
         <Header
           section={
             isKo
-              ? "대표 작업 02 · 계속"
-              : "SELECTED WORK 02 · CONTINUED"
+              ? "대표 작업 · 잇츠미·잇츠밀 계속"
+              : "SELECTED WORK · ITSME & ITSMEAL CONTINUED"
           }
           language={language}
         />
@@ -698,12 +551,12 @@ export default function PortfolioDocument({
           eyebrow="FIELD SYSTEMS · ACCESSIBILITY"
           title={
             isKo
-              ? "100+ 매장과 300+ 기기를 운영하는 시스템"
-              : "Systems Operating Across 100+ Stores and 300+ Devices"
+              ? "잇츠밀의 매장 운영과 키오스크 접근성"
+              : "ItsMeal Store Operations and Kiosk Accessibility"
           }
           intro={
             isKo
-              ? "모바일 앱 하나가 아니라 결제·상품·주문·주방·호출·매출·키오스크와 외부 장비를 하나의 현장 운영 흐름으로 연결했습니다."
+              ? "결제·주문·주방·호출·매출을 키오스크와 매장 장비에 연결했습니다. 접근성 기능을 구현하고 시험평가에 대응했습니다."
               : "Connected payments, catalog, orders, kitchen display, pagers, sales, kiosks, and external hardware into one field-operations flow."
           }
         />
@@ -711,13 +564,13 @@ export default function PortfolioDocument({
           items={
             isKo
               ? [
-                  ["100+", "도입 매장"],
-                  ["300+", "설치 기기"],
+                  ["100곳 이상", "도입 매장 · 2025년 여름"],
+                  ["300대 이상", "설치 기기 · 2025년 여름"],
                   ["NIA", "베리어프리 검증 통과"],
                 ]
               : [
-                  ["100+", "Stores"],
-                  ["300+", "Installed devices"],
+                  ["100+", "Stores · Summer 2025"],
+                  ["300+", "Installed devices · Summer 2025"],
                   ["NIA", "Accessibility verified"],
                 ]
           }
@@ -782,9 +635,160 @@ export default function PortfolioDocument({
       <Page size="A4" style={styles.page}>
         <Header
           section={
+            isKo ? "대표 작업 · 헤이링 AI" : "SELECTED WORK · HEYRING AI"
+          }
+          language={language}
+        />
+        <Heading
+          eyebrow={
             isKo
-              ? "대표 작업 03 · 한국외대 AI 챗봇"
-              : "SELECTED WORK 03 · HUFS AI CHATBOT"
+              ? "회사 프로젝트 · 2026.07 - 2026.09"
+              : "COMPANY PROJECT · 2026.07 - 2026.09"
+          }
+          title={isKo ? "헤이링(Heyring) AI" : "Heyring AI"}
+          intro={
+            isKo
+              ? "AI 튜터와의 예약 통화와 맞춤 피드백을 제공하는 언어 학습 제품에서 모바일 앱, 학습 기능, 배포 파이프라인과 예약 통화 처리 인프라의 개선 설계를 담당했습니다."
+              : "For an AI language-learning app, I shipped Flutter learning features, improved mobile delivery, and designed a new architecture for scheduled calls."
+          }
+        />
+        <Results
+          items={
+            isKo
+              ? [
+                  ["21분대 → 6분대", "모바일 빌드 시간 · 약 70% 단축"],
+                  ["예약 통화", "처리 구조 개선 설계"],
+                  ["영어 + 일본어", "지원 학습 언어"],
+                ]
+              : [
+                  ["~21 min → ~6 min", "Mobile build time · down about 70%"],
+                  ["Scheduled calls", "New architecture designed"],
+                  ["English + Japanese", "Learning languages"],
+                ]
+          }
+        />
+        <View style={styles.caseGrid}>
+          <View style={styles.caseCol}>
+            <Text style={styles.label}>
+              {isKo ? "문제와 역할" : "Problem and Role"}
+            </Text>
+            <Text style={styles.body}>
+              {isKo
+                ? "입사 직후 긴 모바일 빌드 과정과 영어 중심 학습 경험을 개선했습니다. 예약 통화 작업은 API와 같은 EC2에서 처리되어 커넥션 한도 때문에 실행이 지연되는 문제가 있었습니다."
+                : "Improved a long mobile build process and an English-only learning experience. Scheduled calls shared one EC2 instance with the API and hit connection limits."}
+            </Text>
+          </View>
+          <View style={styles.caseCol}>
+            <Text style={styles.label}>
+              {isKo ? "주요 실행" : "Key Actions"}
+            </Text>
+            {(isKo
+              ? [
+                  "모바일 CI/CD 적용과 빌드 병목 개선",
+                  "일본어 학습과 단어·표현 저장·복습 기능",
+                  "예약 통화 처리 책임을 단계별로 나눈 개선 구조 설계",
+                ]
+              : [
+                  "Introduced mobile CI/CD and removed build bottlenecks",
+                  "Added Japanese and save-and-review learning",
+                  "Designed separate stages for scheduled-call processing",
+                ]
+            ).map((x) => (
+              <Text key={x} style={styles.bullet}>
+                • {x}
+              </Text>
+            ))}
+          </View>
+        </View>
+        <Text style={styles.sectionTitle}>
+          {isKo
+            ? "예약 통화 처리 개선 설계"
+            : "Scheduled-call Infrastructure Redesign"}
+        </Text>
+        <View style={styles.flow}>
+          {(isKo
+            ? [
+                ["Scheduler", "1분 주기 대상 생성"],
+                ["Dispatcher", "통화 조건 판단"],
+                ["Queue", "비동기 작업 완충"],
+                ["Worker", "실제 통화 실행"],
+              ]
+            : [
+                ["Scheduler", "Create due work"],
+                ["Dispatcher", "Evaluate calls"],
+                ["Queue", "Buffer async work"],
+                ["Worker", "Execute calls"],
+              ]
+          ).map(([a, b], i, arr) => (
+            <React.Fragment key={a}>
+              <View style={styles.flowBox}>
+                <Text style={styles.flowTitle}>{a}</Text>
+                <Text style={styles.flowText}>{b}</Text>
+              </View>
+              {i < arr.length - 1 ? <Text style={styles.arrow}>›</Text> : null}
+            </React.Fragment>
+          ))}
+        </View>
+        <Text style={styles.quote}>
+          {isKo
+            ? "단일 서버의 병목을 줄이고 한 단계의 장애가 다른 작업에 번지지 않도록 처리 단계를 나누고, 각 단계에 맞는 관리형 서비스를 선정했습니다."
+            : "The design separates scheduled-call processing into stages and assigns a managed service to each stage to limit bottlenecks and contain failures."}
+        </Text>
+        <Footer language={language} />
+      </Page>
+
+      <Page size="A4" style={styles.page}>
+        <Header
+          section={isKo ? "대표 작업 · 댓츠원 면접 AI" : "SELECTED WORK · THAT'SONE AI INTERVIEW PRACTICE"}
+          language={language}
+        />
+        <Heading
+          eyebrow={isKo ? "2026.10 - 현재" : "2026.10 - Present"}
+          title={isKo ? "댓츠원 면접 AI" : "That'sOne AI Interview Practice"}
+          intro={
+            isKo
+              ? "학생이 학교생활기록부에 담긴 활동을 바탕으로 대학 입시 면접을 연습하는 웹 서비스를 개발하고 운영하고 있습니다."
+              : "I build and operate a web app that helps students practice for university admissions interviews using activities from their school records."
+          }
+        />
+        <View style={styles.caseGrid}>
+          <View style={styles.caseCol}>
+            <Text style={styles.label}>
+              {isKo ? "학생용 면접 연습" : "Interview Practice for Students"}
+            </Text>
+            <Text style={styles.body}>
+              {isKo
+                ? "생활기록부 PDF에서 활동을 찾아 맞춤 질문을 만들고, 질문의 근거가 된 문장을 표시합니다. 학생은 음성이나 텍스트로 답하고, 문항별 피드백과 PDF 리포트를 연습 이력에서 확인할 수 있습니다."
+                : "The app generates questions from a student’s school record and shows the passages that informed each question. Students can answer by voice or text and revisit their feedback and PDF reports."}
+            </Text>
+          </View>
+          <View style={styles.caseCol}>
+            <Text style={styles.label}>
+              {isKo ? "배포와 운영 개선" : "Deployment and Operations"}
+            </Text>
+            <Text style={styles.body}>
+              {isKo
+                ? "Gemini와 Cloud Speech-to-Text를 연동하고 Cloud Run에 배포했습니다. 화면이 갱신되더라도 작성 중인 답변이 유지되도록 했으며, PDF 읽기 오류를 진단하고 결과 저장 실패 시 복구할 수 있도록 개선했습니다."
+                : "I integrated Gemini and Cloud Speech-to-Text and deployed the app on Cloud Run. I added draft preservation across refreshes and improved diagnostics for PDF reading errors and recovery after failed result saves."}
+            </Text>
+          </View>
+        </View>
+        <Image
+          style={styles.wideImage}
+          src={image("thatsone/interview-report.png")}
+        />
+        <Text style={styles.imageCaption}>
+          {isKo ? "가상 샘플로 생성한 면접 연습 리포트" : "Practice report generated from synthetic data"}
+        </Text>
+        <Footer language={language} />
+      </Page>
+
+      <Page size="A4" style={styles.page}>
+        <Header
+          section={
+            isKo
+              ? "추가 사례 · 한국외대 AI 챗봇"
+              : "ADDITIONAL CASE · HUFS AI CHATBOT"
           }
           language={language}
         />
@@ -793,22 +797,22 @@ export default function PortfolioDocument({
           title={isKo ? "한국외대 AI 학사 챗봇" : "HUFS AI Academic Chatbot"}
           intro={
             isKo
-              ? "전자규정집과 학사 데이터를 기반으로 답변하고 근거 조항을 함께 제시하는 교육 AX PoC입니다. 검증된 Q&A와 구조적 RAG를 결합하고, 회귀 테스트로 품질을 관리합니다."
-              : "An education AX PoC answering from regulations and academic data with source citations. Combines verified Q&A with structural RAG and manages quality through regression tests."
+              ? "전자규정집과 학사 데이터를 바탕으로 질문에 답하고 근거 조항을 표시하는 챗봇입니다. 검증된 Q&A와 학칙 검색을 결합하고, 회귀 테스트로 답변 품질을 확인합니다."
+              : "The chatbot answers academic questions and cites relevant regulations. It combines verified Q&A with retrieval from academic regulations and uses regression tests to check answer quality."
           }
         />
         <Results
           items={
             isKo
               ? [
-                  ["약 80명", "오픈 2주차 DAU"],
-                  ["약 300건", "하루 질문 수"],
-                  ["진행 중", "2026.08 개발 · 09 PoC"],
+                  ["약 80명", "일일 활성 사용자 · 공개 2주 차"],
+                  ["약 300건", "하루 질문 수 · 공개 2주 차"],
+                  ["PoC 진행 중", "2026년 9월 공개"],
                 ]
               : [
-                  ["About 80", "DAU in week two"],
-                  ["About 300", "Daily questions"],
-                  ["Ongoing", "Built Aug · PoC Sep 2026"],
+                  ["About 80", "Daily active users · Week two"],
+                  ["About 300", "Questions per day · Week two"],
+                  ["Ongoing PoC", "Launched Sep 2026"],
                 ]
           }
         />
@@ -819,12 +823,12 @@ export default function PortfolioDocument({
             </Text>
             {(isKo
               ? [
-                  "검증 Q&A와 구조적 RAG의 하이브리드 답변",
+                  "검증된 Q&A와 학칙·규정 조항 검색을 활용한 답변",
                   "답변별 학칙·규정 근거 조항 인용",
                   "낮은 신뢰도 답변의 검토·승인 흐름",
                 ]
               : [
-                  "Hybrid verified Q&A and structural RAG",
+                  "Verified Q&A and retrieval from academic regulations",
                   "Regulation citations attached to answers",
                   "Review and approval for low confidence",
                 ]
@@ -891,27 +895,27 @@ export default function PortfolioDocument({
           <ProjectCard
             src="thatsone/kiosk-landing.png"
             title={isKo ? "댓츠원 DX 플랫폼" : "That'sOne DX Platform"}
-            meta={isKo ? "2026.05 - 2026.10 예정" : "2026.05 - planned 2026.10"}
+            meta={isKo ? "2026.05 - 2026.10" : "2026.05 - 2026.10"}
             description={
               isKo
-                ? "관리자 웹·학생용 PWA·내부 키오스크를 통합 구축하고 실장 중심 상담의 AI 전환을 진행하고 있습니다."
-                : "Building an integrated admin web app, student PWA, and kiosk while converting consulting into an AI-assisted workflow."
+                ? "관리자 웹·학생용 PWA·내부 키오스크를 구축하고 실장이 진행하던 학생 상담에 AI 지원 기능을 적용했습니다."
+                : "Built an admin web app, a student PWA and an internal kiosk, and added AI support for student counseling."
             }
             tags="Next.js · Spring Boot · PostgreSQL · PWA · AI"
           />
           <ProjectCard
-            title={isKo ? "Pinta AI 내부 운영 AX" : "Pinta AI Operations AX"}
+            title={isKo ? "Pinta AI 사내 운영 자동화" : "Pinta AI Internal Automation"}
             meta={
               isKo
-                ? "2026.07 - 2026.10 · 합류 전"
-                : "2026.07 - 2026.10 · PRE-EMPLOYMENT"
+                ? "2026.07 - 2026.09 · 합류 전"
+                : "2026.07 - 2026.09 · PRE-EMPLOYMENT"
             }
             description={
               isKo
-                ? "합류 전 반복 운영 업무를 자동화하고 일부 흐름을 클라우드 운영 환경으로 이관했습니다."
-                : "Before joining, automated recurring operations and moved selected workflows into cloud operations."
+                ? "부가세 증빙 분류·연결, 지원사업 서류·예산 검산 도구와 CRM을 초기 구축했습니다. 입사 후 CRM 개편·운영 전환으로 이어졌습니다."
+                : "Built tax-evidence workflows, application-document and budget tools, and the initial CRM. Continued CRM improvements and operational migration after joining."
             }
-            tags="TypeScript · Node.js · PostgreSQL · Playwright · GCP · LLM"
+            tags="TypeScript · Node.js · PostgreSQL · Playwright · LLM"
           />
           <ProjectCard
             src="raintown/raintown-admin1.png"
@@ -923,17 +927,6 @@ export default function PortfolioDocument({
                 : "Operating the live product across design, Flutter, Firebase backend, React admin, delivery, and support."
             }
             tags="Flutter · Firebase · React · Next.js"
-          />
-          <ProjectCard
-            src="yunit/yunit1.png"
-            title={isKo ? "윤잇 브랜드 앱" : "Yooneat Brand App"}
-            meta="2025.08 - 2025.11"
-            description={
-              isKo
-                ? "PG 결제, 구독 정기결제, 쿠폰과 푸시를 포함한 커머스 모바일 앱을 개발해 출시했습니다."
-                : "Built and launched a commerce app with PG payments, subscriptions, coupons, and push."
-            }
-            tags="Flutter · Payments · Subscription · FCM"
           />
         </View>
         <Footer language={language} />
@@ -955,8 +948,8 @@ export default function PortfolioDocument({
           }
           intro={
             isKo
-              ? "팝업스토어, 골프 대회, 매장, 학원 등 운영 환경이 다른 현장에서 결제와 하드웨어를 안정적으로 연결했습니다."
-              : "Integrated payments and hardware across pop-ups, golf tournaments, stores, and academies with different operational constraints."
+              ? "치지직 팝업스토어에서는 얼굴인식 결제를, KLPGA 대회에서는 재고와 현장 발권을 연결했습니다."
+              : "Connected face authentication to payments in a pop-up store and inventory to on-site ticketing at golf tournaments."
           }
         />
         <View style={styles.grid}>
@@ -982,129 +975,6 @@ export default function PortfolioDocument({
             }
             tags="Flutter · Kiosk · Payments · Ticketing"
           />
-          <ProjectCard
-            src="chewing/chewing1.png"
-            title={isKo ? "츄잉 결제·출결 앱" : "Chewing Payment & Attendance"}
-            meta="2025.07 - 2025.09"
-            description={
-              isKo
-                ? "Jetpack Compose 앱에 WVCAT 결제, 얼굴인식, 바코드 스캐너를 연동했습니다."
-                : "Integrated WVCAT payments, face recognition, and barcode scanning in a Compose app."
-            }
-            tags="Kotlin · Compose · WVCAT · DeepPass"
-          />
-          <ProjectCard
-            src="bankx/bankx1.png"
-            title="BankX · Windows POS Agent"
-            meta="2025.04 - 2025.08"
-            description={
-              isKo
-                ? "플로팅 모드, USB 영수증 프린터, 결제·환불 내역을 제공하는 Windows 에이전트를 개발했습니다."
-                : "Built a Windows agent with floating mode, USB receipt printing, and payment history."
-            }
-            tags="Flutter Windows · ESC/POS · USB"
-          />
-        </View>
-        <Footer language={language} />
-      </Page>
-
-      <Page size="A4" style={styles.page}>
-        <Header
-          section={isKo ? "경력 · 기술 · 연락처" : "CAREER · SKILLS · CONTACT"}
-          language={language}
-        />
-        <Heading
-          eyebrow="PROFILE"
-          title={
-            isKo
-              ? "고객 환경에서 제품의 가치를 검증합니다"
-              : "I Validate Product Value in Customer Environments"
-          }
-          intro={profile.summary[language]}
-        />
-        <Text style={styles.sectionTitle}>{isKo ? "경력" : "Experience"}</Text>
-        {(isKo
-          ? [
-              [
-                "2026.10.12 - 현재",
-                "Pinta AI",
-                "AI Security Forward Deployed Engineer",
-              ],
-              ["2026.07 - 2026.09", "하이퍼노바", "Product Engineer"],
-              ["2021.12 - 2026.02", "화이트블록", "Developer"],
-              ["2021.02 - 2021.12", "로플랫", "Software Engineer"],
-              ["2019.12 - 2020.08", "주식회사옷깃", "Android Developer"],
-              ["2019.08 - 2019.10", "에브리웨어", "Android Developer"],
-            ]
-          : [
-              [
-                "2026.10.12 - Present",
-                "Pinta AI",
-                "AI Security Forward Deployed Engineer",
-              ],
-              ["2026.07 - 2026.09", "Hypernova", "Product Engineer"],
-              ["2021.12 - 2026.02", "Whiteblock", "Developer"],
-              ["2021.02 - 2021.12", "Loplat", "Software Engineer"],
-              ["2019.12 - 2020.08", "Otgit", "Android Developer"],
-              ["2019.08 - 2019.10", "Everywear", "Android Developer"],
-            ]
-        ).map(([period, company, role]) => (
-          <View key={company} style={styles.timeline}>
-            <Text style={styles.timelinePeriod}>{period}</Text>
-            <Text style={styles.timelineCompany}>{company}</Text>
-            <Text style={styles.timelineRole}>{role}</Text>
-          </View>
-        ))}
-        <Text style={[styles.sectionTitle, { marginTop: 14 }]}>
-          {isKo ? "핵심 기술" : "Core Technologies"}
-        </Text>
-        <View style={styles.grid}>
-          {[
-            ["Mobile", "Flutter · Dart · Kotlin · Swift · React Native"],
-            [
-              "Web & Backend",
-              "React · Next.js · Spring Boot · FastAPI · Node.js · PostgreSQL",
-            ],
-            [
-              "AI Security & Automation",
-              "Agent Runtime · MCP · LLM · RAG · Playwright",
-            ],
-            [
-              "Infrastructure & CI/CD",
-              "GCP · Docker · GitHub Actions · Fastlane · Queue Architecture",
-            ],
-          ].map(([title, text]) => (
-            <View key={title} style={styles.capability}>
-              <Text style={styles.cardTitle}>{title}</Text>
-              <Text style={styles.cardText}>{text}</Text>
-            </View>
-          ))}
-        </View>
-        <Text style={[styles.sectionTitle, { marginTop: 14 }]}>
-          {isKo ? "학력·수료 및 연락처" : "Education, Training, and Contact"}
-        </Text>
-        <View style={styles.caseGrid}>
-          <View style={styles.caseCol}>
-            <Text style={styles.body}>
-              {isKo
-                ? "한국외국어대학교 컴퓨터공학부 · 재학 중\n소프트웨어 마에스트로 9기"
-                : "Hankuk University of Foreign Studies · Division of Computer Engineering\nSoftware Maestro, 9th Cohort"}
-            </Text>
-          </View>
-          <View style={styles.caseCol}>
-            <Text style={styles.body}>
-              {profile.email} · {profile.phone}
-            </Text>
-            <Link
-              style={[styles.body, styles.link]}
-              src={profile.portfolio ?? ""}
-            >
-              puze8681.github.io
-            </Link>
-            <Link style={[styles.body, styles.link]} src={profile.github}>
-              github.com/puze8681
-            </Link>
-          </View>
         </View>
         <Footer language={language} />
       </Page>

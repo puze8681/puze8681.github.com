@@ -23,8 +23,8 @@ export const skillsData: LocalizedData<Skill[]> = {
     {
       icon: "Wrench",
       title: "AI & Automation",
-      description: "LLM • RAG • Playwright",
-      details: ["문서 기반 질의응답", "업무 자동화", "답변 품질 검증"],
+      description: "Python SDK • Agent Runtime • LLM • RAG • Playwright",
+      details: ["고객 SDK·정책 판정 연동", "업무 자동화", "실행 기록·마스킹 검증"],
     },
     {
       icon: "GitBranch",
@@ -61,8 +61,8 @@ export const skillsData: LocalizedData<Skill[]> = {
     {
       icon: "Wrench",
       title: "AI & Automation",
-      description: "LLM • RAG • Playwright",
-      details: ["Document Q&A", "Workflow Automation", "Answer Validation"],
+      description: "Python SDK • Agent Runtime • LLM • RAG • Playwright",
+      details: ["Customer SDK & Policy Integration", "Workflow Automation", "Execution & Masking Validation"],
     },
     {
       icon: "GitBranch",
