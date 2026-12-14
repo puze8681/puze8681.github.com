@@ -452,20 +452,16 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       id: 21,
       slug: "pinta-agent-sdk",
       tag: "회사 프로젝트 · FDE / AI Security",
-      title: "Pinta AI 고객용 Python AgentRunner SDK",
-      period: "2026.10 - 현재 · 2026.12.12 기준",
+      title: "Pinta AI 고객 AI 에이전트 보안 검증 PoC",
+      period: "2026.10 - 현재",
       description:
-        "고객 PoC를 위해 Python AgentRunner용 SDK를 개발했습니다. 실행 기록과 정책 판정 결과를 Pinta 백엔드와 운영 콘솔에 연동한 뒤 Pinta 운영 환경에 배포했습니다. 고객에게 SDK와 설치 가이드를 전달하고, PoC 중 제보된 마스킹 문제를 재현해 개선했습니다.",
-      tech: ["Python", "SDK", "Agent Runtime", "Policy Integration", "API Integration"],
+        "고객 기술팀이 자사 AI 에이전트의 어떤 실행이 허용되거나 차단되는지 직접 확인할 수 있도록 검증 환경을 구축하고 전달했습니다.",
+      tech: ["Python", "Agent Runtime", "Policy Integration"],
       links: [{ label: "서비스", url: "https://pinta.sh/" }],
       features: [
-        "고객 AgentRunner 샘플을 실행하는 테스트 환경 구성과 일반 응답·스트리밍 검증",
-        "모델·도구 호출 기록, 민감정보 마스킹, 실행 전 정책 판정·차단 구현",
-        "Audit Log·AI Assets·Incident Flow 3개 운영 콘솔 화면과 백엔드에 실행 기록 연동",
-        "관찰 모드의 탐지와 차단 모드의 실제 실행 차단을 콘솔에 구분해 표시",
-        "2026.11.17~18 Pinta 운영 환경 반영 확인 후 고객에게 SDK·설치 가이드·콘솔 접속 안내 전달",
-        "고객 제보 기반 합성 입력 6건을 SDK 3개 버전에서 비교하고 마스킹 개선판 병합",
-        "개선판 설치본 테스트 92개 통과와 검증 결과 고객 회신",
+        "고객의 AI 에이전트 샘플에 보안 정책을 적용해 실행 허용·차단 동작을 검증할 수 있도록 구성",
+        "검증에 필요한 연동을 Pinta 운영 환경에 배포",
+        "고객 기술팀에 설치 가이드와 검증 환경 접속 정보를 전달",
       ],
     },
     {
@@ -590,7 +586,7 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       title: "Pinta AI 내부 운영 AX",
       period: "2026.07 - 2026.09 · 합류 전",
       description:
-        "Pinta AI 합류 전 외부 프로젝트로 부가세 증빙 수집·분류와 지원사업 서류 작성, 영업·투자 CRM 초기 구축을 수행했습니다. 설치 가이드와 사용자 피드백으로 예외 처리를 보완했습니다. 입사 후 CRM 개편과 클라우드 운영 전환은 Pinta AI 재직 경력에 별도로 정리했습니다.",
+        "Pinta AI 합류 전 외부 프로젝트로 부가세 증빙 수집·분류와 지원사업 서류 작성, 영업·투자 CRM 초기 구축을 수행했습니다. 설치 가이드와 사용자 피드백으로 예외 처리를 보완했습니다.",
       tech: ["TypeScript", "Node.js", "PostgreSQL", "Playwright", "LLM"],
       links: [{ label: "Website", url: "https://pinta.sh/" }],
       features: [
@@ -943,20 +939,16 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       id: 21,
       slug: "pinta-agent-sdk",
       tag: "Company Project · FDE / AI Security",
-      title: "Pinta AI Customer Python AgentRunner SDK",
-      period: "2026.10 - Present · as of Dec 12, 2026",
+      title: "Pinta AI · Customer AI Agent Security PoC",
+      period: "2026.10 - Present",
       description:
-        "Built a Python AgentRunner SDK for a customer PoC. Connected execution logs and policy decisions to Pinta's backend and console, then deployed the integration to Pinta production. Delivered the SDK and installation guide to the customer and reproduced and fixed masking issues reported during the PoC.",
-      tech: ["Python", "SDK", "Agent Runtime", "Policy Integration", "API Integration"],
+        "I built and handed off a test environment so the customer’s engineers could check which actions security policies allowed or blocked on their sample AI agent.",
+      tech: ["Python", "Agent Runtime", "Policy Integration"],
       links: [{ label: "Service", url: "https://pinta.sh/" }],
       features: [
-        "Built a test environment for the customer sample and validated regular and streaming responses",
-        "Implemented model/tool-call recording, sensitive-data masking, and pre-execution policy evaluation and blocking",
-        "Connected execution records to the backend and three console views: Audit Log, AI Assets, and Incident Flow",
-        "Distinguished observed detections from actions actually blocked in the console",
-        "Verified Pinta production updates on Nov 17-18, 2026, then delivered the SDK, installation guide, and console-access instructions",
-        "Compared six synthetic customer-reported cases across three SDK versions and merged masking fixes",
-        "Passed 92 tests against the installed updated package and sent validation results to the customer",
+        "Applied security policies to the customer’s sample agent so its engineers could test which actions were allowed or blocked",
+        "Deployed the test integration to Pinta’s production environment",
+        "Handed off setup instructions and access details for the test environment to the customer’s engineering team",
       ],
     },
     {
@@ -1081,7 +1073,7 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       title: "Pinta AI Internal Operations AX",
       period: "2026.07 - 2026.09 · pre-employment",
       description:
-        "A pre-employment project covering tax-evidence collection and classification, application-document generation, and the initial sales/investment CRM. Improved exception handling through installation guidance and user feedback. Post-hire CRM improvements and cloud migration are described under Pinta AI employment.",
+        "Before joining Pinta AI, I built tools to collect and classify VAT records, draft grant applications, and track sales and investment contacts. I used feedback from the team to improve how the tools handled exceptions.",
       tech: ["TypeScript", "Node.js", "PostgreSQL", "Playwright", "LLM"],
       links: [{ label: "Website", url: "https://pinta.sh/" }],
       features: [

@@ -79,7 +79,7 @@ export default function Experience() {
                       href={`/portfolio/${project.detailSlug}`}
                       className="w-fit text-sm font-semibold text-[var(--accent-cyan)] hover:underline"
                     >
-                      {language === "ko" ? "SDK 개발 사례 보기" : "View the SDK case study"}
+                      {language === "ko" ? "고객 PoC 사례 보기" : "View the customer PoC case study"}
                     </Link>
                   )}
                 </div>

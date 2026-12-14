@@ -239,22 +239,81 @@ const styles = StyleSheet.create({
   },
   tags: { fontSize: 7, color: "#64748B", marginTop: 7, lineHeight: 1.5 },
   link: { color: "#0E7490", textDecoration: "none" },
+  fieldSection: { paddingTop: 15, paddingBottom: 17, borderTop: "1px solid #CBD5E1" },
+  fieldTitle: { fontSize: 14, fontWeight: 700, color: "#0F172A", marginBottom: 6 },
+  fieldText: { fontSize: 11, color: "#334155", lineHeight: 1.57 },
 });
 
 type Language = "ko" | "en";
 
 const selectedCases = {
   ko: [
+    ["pinta-case", "Pinta AI · Forward Deployed Engineer", "잠재 고객 미팅을 직접 확보하고 대구·평택 현장을 방문했습니다. 별도 고객 PoC에서는 AI 에이전트의 보안 정책을 검증할 수 있는 환경을 구축해 전달했습니다."],
     ["itsme-case", "잇츠미·잇츠밀", "대학 생활 앱과 매장 운영 시스템. 잇츠미를 2개월 만에 출시하고 잇츠밀을 자체 개발했습니다. 2026년 2월 기준 두 제품은 13개 대학에 도입됐습니다."],
     ["heyring-case", "헤이링 AI", "AI 전화 언어 학습 앱. 일본어 학습과 단어·표현 저장 기능을 출시하고, 모바일 빌드 시간을 21분대에서 6분대로 줄였습니다."],
     ["interview-case", "댓츠원 면접 AI", "생활기록부 기반 입시 면접 연습 서비스. 개발과 운영을 맡아 새로고침 시 답변을 유지하고 결과 저장 실패 시 복구할 수 있게 했습니다."],
   ],
   en: [
+    ["pinta-case", "Pinta AI · Forward Deployed Engineer", "I secured meetings with prospective customers and visited sites in Daegu and Pyeongtaek. For a separate customer PoC, I built and handed off an environment for testing AI agent security policies."],
     ["itsme-case", "ItsMe and ItsMeal", "A campus life app and store operations system. Launched ItsMe in two months and built ItsMeal in-house. The two products reached 13 universities by February 2026."],
     ["heyring-case", "Heyring AI", "An AI phone-based language learning app. Shipped Japanese lessons and a vocabulary-saving feature and cut mobile build time from about 21 to about 6 minutes."],
     ["interview-case", "That'sOne AI Interview Practice", "An admissions interview practice app based on school records. I built the app and continue to operate it. Students can keep draft answers after a refresh and recover results after a failed save."],
   ],
 } as const;
+
+const pintaCase = {
+  ko: {
+    section: "대표 작업 · Pinta AI",
+    title: "고객 발굴과 AI 보안 검증",
+    intro: "Forward Deployed Engineer · 2026.10.12–현재\n고객사에 AI 보안 제품을 도입하는 데 필요한 기술 업무를 담당합니다.",
+    sections: [
+      {
+        title: "COMEUP에서 5개 기업, 오피스아워에서 금융사와 미팅",
+        detail: "COMEUP 참가 기업을 조사하고 미팅 매칭에 직접 지원해 5개 기업을 만났습니다. 별도로 사업협력 오피스아워에 지원해 선정됐고, 금융사와 미팅했습니다.",
+      },
+      {
+        title: "대구·평택 현장 방문과 도입 요구 파악",
+        detail: "대구·평택으로 현장 출장을 다녔습니다. 제조 현장에서는 고객이 제품을 적용하려는 환경과 요구사항을 확인하고, 연동 범위와 기술적으로 검증할 항목을 정리했습니다.",
+      },
+      {
+        title: "실제 고객 PoC에 필요한 보안 검증 환경 구축",
+        detail: "별도 고객 PoC에서는 고객의 AI 에이전트 샘플에 보안 정책을 적용해, 어떤 실행이 허용되거나 차단되는지 확인할 수 있게 구현했습니다. Pinta 운영 환경에 반영하고 고객 기술팀에 설치 가이드와 검증 환경 접속 정보를 전달했습니다.",
+      },
+      {
+        title: "샌프란시스코에서 먼저 나눈 대화가 밋업 초대로",
+        detail: "샌프란시스코 AI 에이전트·보안 행사에서 잠재 협력사와 업계 관계자에게 먼저 말을 걸었고, 현장에서 만난 관계자에게 다른 밋업 초대를 받았습니다.",
+      },
+    ],
+  },
+  en: {
+    section: "SELECTED WORK · PINTA AI",
+    title: "Customer discovery and AI security validation",
+    intro: "Forward Deployed Engineer · Oct 12, 2026–present\nI handle the technical work needed to bring Pinta’s AI security products into customer environments.",
+    sections: [
+      {
+        title: "Met five companies at COMEUP and a financial services firm",
+        detail: "I researched COMEUP participants and requested meetings through its matchmaking program. I also applied to a separate business matchmaking office-hours program, was selected, and met with a financial services firm.",
+      },
+      {
+        title: "Identified deployment requirements through site visits",
+        detail: "I traveled to Daegu and Pyeongtaek for site visits. At a manufacturing site, I learned where the customer wanted to use the product and documented what would need to be integrated and tested.",
+      },
+      {
+        title: "Delivered a security test environment for a customer PoC",
+        detail: "In a separate customer proof of concept (PoC), I applied security policies to the customer’s sample AI agent so its engineers could check which actions were allowed or blocked. I deployed the test integration to Pinta’s production environment and handed off setup instructions and access details.",
+      },
+      {
+        title: "An on-site conversation led to another meetup invitation",
+        detail: "At AI agent and security events in San Francisco, I approached potential partners and industry contacts. One person I met invited me to another meetup.",
+      },
+    ],
+  },
+} satisfies Record<Language, {
+  section: string;
+  title: string;
+  intro: string;
+  sections: { title: string; detail: string }[];
+}>;
 
 function Header({
   section,
@@ -338,6 +397,7 @@ export default function PortfolioDocument({
 }) {
   const isKo = language === "ko";
   const overview = recruitingProfile[language];
+  const pinta = pintaCase[language];
   return (
     <Document
       title={`${profile.name[language]} - Portfolio`}
@@ -374,6 +434,18 @@ export default function PortfolioDocument({
             </Link>
           </View>
         </View>
+      </Page>
+
+      <Page id="pinta-case" size="A4" style={styles.page}>
+        <Header section={pinta.section} language={language} />
+        <Heading eyebrow="PINTA AI" title={pinta.title} intro={pinta.intro} />
+        {pinta.sections.map(({ title, detail }) => (
+          <View key={title} style={styles.fieldSection}>
+            <Text style={styles.fieldTitle}>{title}</Text>
+            <Text style={styles.fieldText}>{detail}</Text>
+          </View>
+        ))}
+        <Footer language={language} />
       </Page>
 
       <Page id="itsme-case" size="A4" style={styles.page}>
@@ -818,8 +890,8 @@ export default function PortfolioDocument({
             }
             description={
               isKo
-                ? "부가세 증빙 분류·연결, 지원사업 서류·예산 검산 도구와 CRM을 초기 구축했습니다. 입사 후 CRM 개편·운영 전환으로 이어졌습니다."
-                : "Built tax-evidence workflows, application-document and budget tools, and the initial CRM. Continued CRM improvements and operational migration after joining."
+                ? "부가세 증빙 분류와 지원사업 서류 작성·예산 검산에 쓰는 사내 도구를 구축했습니다."
+                : "Built internal tools for organizing VAT records and preparing and checking grant applications."
             }
             tags="TypeScript · Node.js · PostgreSQL · Playwright · LLM"
           />
