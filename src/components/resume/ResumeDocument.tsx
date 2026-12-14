@@ -10,7 +10,7 @@ import {
   Text,
   View,
 } from "@react-pdf/renderer";
-import { profile } from "@/data/profile";
+import { profile, recruitingProfile } from "@/data/profile";
 import DocumentFooter from "@/components/resume/DocumentFooter";
 
 const fontBaseUrl =
@@ -55,7 +55,7 @@ const styles = StyleSheet.create({
     lineHeight: 1.7,
   },
   link: { color: "#0E7490", textDecoration: "none" },
-  section: { marginBottom: 12 },
+  section: { marginBottom: 10 },
   sectionTitle: {
     fontSize: 12.8,
     fontWeight: 700,
@@ -65,22 +65,9 @@ const styles = StyleSheet.create({
     marginBottom: 10,
   },
   summary: { fontSize: 9.4, lineHeight: 1.7, color: "#334155" },
-  capabilityRow: { flexDirection: "row", gap: 8 },
-  capability: {
-    flex: 1,
-    padding: 10,
-    backgroundColor: "#F8FAFC",
-    borderTop: "2px solid #0891B2",
-    borderRadius: 3,
-  },
-  capabilityTitle: {
-    fontSize: 9.2,
-    fontWeight: 700,
-    color: "#0F172A",
-    marginBottom: 4,
-    lineHeight: 1.35,
-  },
-  capabilityText: { fontSize: 7.8, color: "#475569", lineHeight: 1.55 },
+  introSkills: { fontSize: 8.6, fontWeight: 700, color: "#0F172A", marginTop: 6 },
+  highlight: { fontSize: 8.7, color: "#334155", lineHeight: 1.5, marginBottom: 3 },
+  highlightCompany: { fontWeight: 700, color: "#0F172A" },
   company: { marginBottom: 9 },
   companyTop: {
     flexDirection: "row",
@@ -107,7 +94,7 @@ const styles = StyleSheet.create({
   projectName: { fontSize: 9.3, fontWeight: 700, color: "#0F172A", flex: 1 },
   projectPeriod: { fontSize: 7.2, color: "#64748B" },
   bullet: {
-    fontSize: 8.05,
+    fontSize: 8.7,
     color: "#475569",
     lineHeight: 1.52,
     marginBottom: 2.5,
@@ -148,9 +135,8 @@ const styles = StyleSheet.create({
 type Language = "ko" | "en";
 type Copy = {
   summary: string;
-  capabilities: Array<[string, string]>;
   sections: {
-    capabilities: string;
+    highlights: string;
     experience: string;
     selected: string;
     skills: string;
@@ -174,22 +160,8 @@ const copy: Record<Language, Copy> = {
   ko: {
     summary:
       profile.summary.ko,
-    capabilities: [
-      [
-        "고객 기술 도입",
-        "고객 요구 파악부터 기술 연동·검증·배포까지 도입 전반을 담당하고 현장의 요구를 제품에 반영합니다.",
-      ],
-      [
-        "모바일 앱 개발·운영",
-        "Flutter로 iOS·Android 앱을 설계하고 출시합니다. CI/CD를 구축하고 운영 중 발생한 문제를 개선합니다.",
-      ],
-      [
-        "제품 첫 출시와 확장",
-        "첫 버전을 출시하고 첫 고객사 도입 이후에도 제품을 여러 고객 환경으로 확장한 경험이 있습니다.",
-      ],
-    ],
     sections: {
-      capabilities: "핵심 역량",
+      highlights: "대표 성과",
       experience: "경력",
       selected: "외부 프로젝트",
       skills: "핵심 기술",
@@ -203,12 +175,13 @@ const copy: Record<Language, Copy> = {
         period: "2026.10.12 - 현재",
         projects: [
           {
-            name: "고객 기술 도입 및 운영 개선",
+            name: "고객 연동·기술 제안·CRM 개선",
             period: "",
             bullets: [
-              "고객 PoC용 Python SDK에 실행 기록·민감정보 마스킹·정책 기반 차단을 구현하고 Pinta 운영 환경에 배포",
-              "사업협력 오피스아워에서 만난 금융사에 협력제안서·기술 소개서를 전달하고, COMEUP에서 만난 5개 기업에 데모·담당팀 연결 등 후속 제안",
-              "제조업 고객 현장 요구를 바탕으로 4주 PoC를 제안하고, CRM 개편 과정에서 영업 기회 10건을 신규 등록",
+              "고객 PoC용 Python SDK를 개발해 전달하고, 실행 기록과 정책 판정 결과를 Pinta 운영 환경에 연동.",
+              "사업협력 오피스아워에서 만난 금융사에 제안서와 기술 소개서를 전달. COMEUP에서 만난 5개 기업에 데모 등 후속 제안.",
+              "제조업 고객의 현장 요구를 바탕으로 4주 PoC를 제안.",
+              "CRM 개편 과정에서 기업 이력을 검토해 영업 기회 10건을 새로 등록.",
             ],
           },
         ],
@@ -223,7 +196,7 @@ const copy: Record<Language, Copy> = {
             period: "2026.07 - 2026.09",
             bullets: [
               "모바일 CI/CD를 도입하고 빌드 시간을 21분대에서 6분대로 약 70% 단축",
-              "일본어 학습과 단어·표현을 드래그해 저장하고 복습하는 기능 출시",
+              "일본어 학습을 추가하고, 단어와 표현을 드래그해 저장·복습하는 기능 출시",
               "예약 통화 처리 병목을 분석하고 스케줄러·디스패처·큐·통화 실행 워커로 책임을 분리한 개선 구조 설계",
             ],
           },
@@ -240,14 +213,14 @@ const copy: Record<Language, Copy> = {
             bullets: [
               "합류 후 2개월 만에 잇츠미 출시. 한국외국어대학교가 첫 고객사로 서비스 도입",
               "외부 POS·키오스크 연동을 검토한 뒤 잇츠밀을 자체 개발해 주문·결제와 매장 운영을 연결",
-              "퇴사 시점에 두 제품은 13개 대학에 도입. 외부 투자 없이 흑자 전환한 시점까지 핵심 제품 개발·운영을 담당",
+              "2026년 2월 기준 두 제품은 13개 대학에 도입. 회사가 외부 투자 없이 흑자로 전환할 때까지 핵심 기능 개발·운영을 담당.",
             ],
           },
           {
             name: "베리어프리 키오스크",
             period: "2024.10 - 2025.08",
             bullets: [
-              "초도 미팅부터 접근성 요구사항 구현, 시험 대응과 검증서 발급까지 전 과정 리드",
+              "첫 미팅부터 접근성 기능 구현, 시험 대응, 검증서 발급까지 주도",
               "시험평가기관 적합 판정 및 NIA 검증시험 통과",
             ],
           },
@@ -343,22 +316,8 @@ const copy: Record<Language, Copy> = {
   en: {
     summary:
       profile.summary.en,
-    capabilities: [
-      [
-        "Customer integration and deployment",
-        "Define requirements, integrate and validate the product in customer environments, and bring customer feedback into product development.",
-      ],
-      [
-        "Mobile development and operations",
-        "Design and ship Flutter apps for iOS and Android, set up CI/CD, and fix issues that surface in production.",
-      ],
-      [
-        "Product launch and growth",
-        "Ship the first release, support the first customer, and adapt the product to work across more customer environments.",
-      ],
-    ],
     sections: {
-      capabilities: "Core Capabilities",
+      highlights: "Selected Achievements",
       experience: "Experience",
       selected: "Client Projects",
       skills: "Core Technologies",
@@ -372,12 +331,13 @@ const copy: Record<Language, Copy> = {
         period: "2026.10.12 - Present",
         projects: [
           {
-            name: "Customer Integration and Operations",
+            name: "Customer Integration, Technical Proposals, and CRM",
             period: "",
             bullets: [
-              "Built and deployed a Python SDK to Pinta production for a customer PoC, with agent logging, data masking, and policy-based tool blocking",
-              "Sent a proposal and technical brief to a financial firm after office hours and tailored follow-up proposals to five companies met at COMEUP",
-              "Proposed a four-week PoC after a manufacturing-site visit and logged ten new sales opportunities while redesigning the CRM",
+              "Built and delivered a Python SDK for a customer proof of concept. Connected agent logs and policy decisions to Pinta’s production environment.",
+              "Sent a proposal and technical brief to a financial firm through a matchmaking program. Sent tailored follow-ups to five companies met at COMEUP.",
+              "Proposed a four-week proof of concept after a manufacturing-site visit.",
+              "Reviewed company records and added 10 sales opportunities during a CRM overhaul.",
             ],
           },
         ],
@@ -392,7 +352,7 @@ const copy: Record<Language, Copy> = {
             period: "2026.07 - 2026.09",
             bullets: [
               "Introduced mobile CI/CD and cut build time by roughly 70%, from about 21 to about 6 minutes",
-              "Shipped Japanese learning and let users drag to save words and expressions for review",
+              "Added Japanese learning and shipped a drag-to-save feature for reviewing words and expressions.",
               "Designed a scheduled-call architecture separating scheduler, dispatcher, queue, and call-execution workers",
             ],
           },
@@ -409,7 +369,7 @@ const copy: Record<Language, Copy> = {
             bullets: [
               "Launched ItsMe within two months of joining. Hankuk University of Foreign Studies became the first customer",
               "Evaluated external POS and kiosk systems, then built ItsMeal in-house to connect ordering, payments, and store operations",
-              "The two products reached 13 universities by my departure. Owned core development and operations through the company’s transition to profitability without outside investment",
+              "The two products reached 13 universities by February 2026. Owned core development and operations through Whiteblock’s transition to profitability without outside investment.",
             ],
           },
           {
@@ -470,7 +430,7 @@ const copy: Record<Language, Copy> = {
       [
         "That'sOne AI Interview Practice",
         "2026.10 - Present",
-        "Build and operate a web app for admissions interview practice based on school records. Added draft recovery after refresh and result recovery after failed saves.",
+        "Built and maintain a web app that generates interview questions from school records. Draft answers persist after a refresh, and results can be recovered after a failed save.",
       ],
       [
         "HUFS AI Academic Chatbot",
@@ -569,6 +529,7 @@ function Section({
 
 export default function ResumeDocument({ language }: { language: Language }) {
   const t = copy[language];
+  const overview = recruitingProfile[language];
   return (
     <Document
       title={`${profile.name[language]} - Resume`}
@@ -578,16 +539,15 @@ export default function ResumeDocument({ language }: { language: Language }) {
         <Header language={language} />
         <Section title={language === "ko" ? "소개" : "Profile"}>
           <Text style={styles.summary}>{t.summary}</Text>
+          <Text style={styles.introSkills}>{overview.skills}</Text>
         </Section>
-        <Section title={t.sections.capabilities}>
-          <View style={styles.capabilityRow}>
-            {t.capabilities.map(([title, text]) => (
-              <View key={title} style={styles.capability} wrap={false}>
-                <Text style={styles.capabilityTitle}>{title}</Text>
-                <Text style={styles.capabilityText}>{text}</Text>
-              </View>
-            ))}
-          </View>
+        <Section title={t.sections.highlights}>
+          {overview.highlights.map(([company, result]) => (
+            <Text key={company} style={styles.highlight}>
+              <Text style={styles.highlightCompany}>{company} · </Text>
+              {result}
+            </Text>
+          ))}
         </Section>
         <Section title={t.sections.experience}>
           {t.companies.slice(0, 3).map((company) => (

@@ -30,16 +30,7 @@ const translations: Record<Language, Record<string, string>> = {
     "nav.contact": "contact",
 
     // Hero
-    "hero.badge": "Forward Deployed Engineer · Product Engineer",
-    "hero.name": "박태준",
-    "hero.description1": "고객이 현장에서 겪는 문제를",
-    "hero.description2":
-      "제품으로 해결하고 출시와 운영까지 맡는 엔지니어입니다.",
-    "hero.description3":
-      "7년간 모바일을 중심으로 웹·백엔드·인프라·AI를 다뤘습니다.",
-    "hero.description4":
-      "현재 Pinta AI에서 FDE로 고객사의 기술 도입 전반을 담당합니다.",
-    "hero.cta.projects": "대표 작업 보기",
+    "hero.cta.projects": "대표 프로젝트 보기",
     "hero.cta.contact": "연락하기",
 
     // Dashboard
@@ -117,14 +108,6 @@ const translations: Record<Language, Record<string, string>> = {
     "nav.contact": "contact",
 
     // Hero
-    "hero.badge": "Forward Deployed Engineer · Product Engineer",
-    "hero.name": "Taejun Park",
-    "hero.description1": "I build products that solve real customer problems",
-    "hero.description2": "and take them from launch through day-to-day operations.",
-    "hero.description3":
-      "I have seven years of experience across mobile, web, backend, infrastructure, and AI.",
-    "hero.description4":
-      "At Pinta AI, I lead the technical work for customer adoption as a Forward Deployed Engineer.",
     "hero.cta.projects": "View Selected Work",
     "hero.cta.contact": "Contact Me",
 

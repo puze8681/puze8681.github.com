@@ -10,7 +10,7 @@ import {
   Text,
   View,
 } from "@react-pdf/renderer";
-import { profile } from "@/data/profile";
+import { profile, recruitingProfile } from "@/data/profile";
 import DocumentFooter from "@/components/resume/DocumentFooter";
 
 const fontBaseUrl =
@@ -73,22 +73,6 @@ const styles = StyleSheet.create({
     lineHeight: 1.68,
     marginBottom: 16,
   },
-  metricRow: { flexDirection: "row", gap: 8, marginBottom: 17 },
-  metric: {
-    flex: 1,
-    paddingVertical: 10,
-    paddingHorizontal: 9,
-    backgroundColor: "#F1F5F9",
-    borderTop: "3px solid #0891B2",
-    borderRadius: 4,
-  },
-  metricValue: {
-    fontSize: 13.5,
-    fontWeight: 700,
-    color: "#0F172A",
-    lineHeight: 1.2,
-  },
-  metricLabel: { fontSize: 7.1, color: "#64748B", marginTop: 3 },
   sectionTitle: {
     fontSize: 12.5,
     fontWeight: 700,
@@ -98,14 +82,9 @@ const styles = StyleSheet.create({
     marginBottom: 9,
   },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: 9 },
-  capability: {
-    width: "48.9%",
-    minHeight: 72,
-    padding: 10,
-    backgroundColor: "#F8FAFC",
-    borderTop: "2px solid #0F172A",
-    borderRadius: 3,
-  },
+  overviewItem: { paddingVertical: 7, borderBottom: "1px solid #E2E8F0" },
+  overviewTitle: { fontSize: 9.3, fontWeight: 700, color: "#0F172A", marginBottom: 3 },
+  overviewText: { fontSize: 8.8, color: "#334155", lineHeight: 1.6 },
   cardTitle: {
     fontSize: 9.8,
     fontWeight: 700,
@@ -246,30 +225,6 @@ const content = {
     title: "성과 기반 경력기술서",
     intro:
       profile.summary.ko,
-    metrics: [
-      ["7년", "제품 개발 경력"],
-      ["FDE", "현재 역할"],
-      ["Mobile·Web", "Backend까지 연결"],
-      ["AI Security", "Agent·MCP Runtime"],
-    ],
-    capabilities: [
-      [
-        "고객 기술 도입",
-        "고객 요구 파악부터 기술 연동·검증·배포까지 도입 전반을 담당하고 현장의 요구를 제품에 반영합니다.",
-      ],
-      [
-        "모바일 제품 오너십",
-        "Flutter iOS·Android 앱의 구조, 기능, 배포와 운영 품질을 제품 단위로 책임집니다.",
-      ],
-      [
-        "0→1 제품화와 확장",
-        "불명확한 요구사항을 제품으로 정의하고 첫 출시, 고객 도입과 장기 운영까지 이어갑니다.",
-      ],
-      [
-        "제품 경계를 넘는 실행",
-        "웹·백엔드·인프라·AI와 현장 장비를 문제 해결에 필요한 범위까지 연결합니다.",
-      ],
-    ],
     labels: {
       context: "배경과 과제",
       role: "책임 범위",
@@ -512,30 +467,6 @@ const content = {
     title: "Impact Career Profile",
     intro:
       profile.summary.en,
-    metrics: [
-      ["7 years", "Product engineering"],
-      ["FDE", "Current role"],
-      ["Mobile·Web", "Connected to backend"],
-      ["AI Security", "Agent·MCP runtime"],
-    ],
-    capabilities: [
-      [
-        "Technical customer adoption",
-        "Own requirements, integration, validation and deployment across the adoption process, and feed customer needs back into the product.",
-      ],
-      [
-        "Mobile product ownership",
-        "Own Flutter iOS and Android architecture, features, delivery, and operational quality as one product.",
-      ],
-      [
-        "Zero-to-one and scale",
-        "Turn ambiguous requirements into a first launch, customer adoption, and long-term operations.",
-      ],
-      [
-        "Execution across boundaries",
-        "Connect web, backend, infrastructure, AI, and field hardware as the product problem requires.",
-      ],
-    ],
     labels: {
       context: "Context and Challenge",
       role: "Scope and Ownership",
@@ -549,7 +480,7 @@ const content = {
         period: "2026.10.12 - Present",
         role: "Forward Deployed Engineer (AI Security)",
         summary:
-          "Lead the technical work for customer adoption. Turned company meetings into proposals with integration scopes and validation criteria. Built a Python SDK for a customer proof of concept and deployed it to Pinta production.",
+          "Lead technical implementation for customers adopting Pinta’s AI security products. Turned customer requirements into technical proposals and validation criteria. Delivered a Python SDK for a customer proof of concept and connected its logs and policy decisions to Pinta’s production environment.",
         cases: [
           {
             title: "Python AgentRunner SDK and Production Deployment",
@@ -572,7 +503,7 @@ const content = {
               "Companies needed a clear integration scope and validation criteria to evaluate the product after initial meetings.",
             role: "Applied to matchmaking programs, researched companies, and handled meetings and follow-ups. Defined PoC validation criteria and partner integration scope from their requirements.",
             actions: [
-              "Selected for office hours. Met with a financial services firm, coordinated the NDA, and sent a partnership proposal and technical brief",
+              "Selected for a business matchmaking program. Met with a financial services firm, coordinated the NDA, and sent a partnership proposal and technical brief",
               "Researched COMEUP participants, requested meetings, and sent five companies tailored follow-ups proposing demos or team introductions",
               "Proposed a four-week PoC after a manufacturing-site meeting and drafted a security partner integration plan",
             ],
@@ -904,18 +835,17 @@ export default function ImpactCareerDocument({
   language: Language;
 }) {
   const t = content[language];
-  const career =
-    language === "ko"
-      ? [
-          ["2026.10.12 - 현재", "Pinta AI", "AI Security FDE"],
-          ["2026.07 - 2026.09", "하이퍼노바", "Product Engineer"],
-          ["2021.12 - 2026.02", "화이트블록", "Developer"],
-        ]
-      : [
-          ["2026.10.12 - Present", "Pinta AI", "AI Security FDE"],
-          ["2026.07 - 2026.09", "Hypernova", "Product Engineer"],
-          ["2021.12 - 2026.02", "Whiteblock", "Developer"],
-        ];
+  const career = language === "ko"
+    ? [
+        ["Pinta AI", "Forward Deployed Engineer (AI Security)", "2026.10.12 - 현재", "고객 PoC용 Python SDK 전달과 Pinta 운영 환경 연동. 기업 미팅에서 기술 제안과 후속 협의까지 진행."],
+        ["하이퍼노바", "Product Engineer", "2026.07 - 2026.09", "헤이링 AI 모바일 빌드 21분대에서 6분대로 단축. 일본어 학습 추가와 예약 통화 처리 구조 설계."],
+        ["화이트블록", "Developer", "2021.12 - 2026.02", "잇츠미를 2개월 만에 출시하고 잇츠밀을 자체 개발. 2026년 2월 기준 두 제품은 13개 대학에 도입."],
+      ]
+    : [
+        ["Pinta AI", "Forward Deployed Engineer (AI Security)", "Oct 12, 2026 - Present", "Delivered a Python SDK for a customer proof of concept and linked its logs and policy decisions to Pinta’s production environment. Prepared technical proposals and coordinated follow-ups."],
+        ["Hypernova", "Product Engineer", "Jul - Sep 2026", "Cut Heyring AI’s mobile build time from about 21 to about 6 minutes. Added Japanese learning and designed a new architecture for scheduled calls."],
+        ["Whiteblock", "Developer", "Dec 2021 - Feb 2026", "Launched ItsMe in two months and built ItsMeal in-house. The products reached 13 universities by February 2026."],
+      ];
   return (
     <Document
       title={`${profile.name[language]} - ${t.title}`}
@@ -927,37 +857,24 @@ export default function ImpactCareerDocument({
           eyebrow={t.title}
           title={
             language === "ko"
-              ? "핵심 역량"
-              : "Core Capabilities"
+              ? "경력 요약"
+              : "Career Summary"
           }
           intro={t.intro}
         />
-        <View style={styles.metricRow}>
-          {t.metrics.map(([value, label]) => (
-            <View key={label} style={styles.metric}>
-              <Text style={styles.metricValue}>{value}</Text>
-              <Text style={styles.metricLabel}>{label}</Text>
-            </View>
-          ))}
-        </View>
-        <View style={styles.grid}>
-          {t.capabilities.map(([title, text]) => (
-            <View key={title} style={styles.capability} wrap={false}>
-              <Text style={styles.cardTitle}>{title}</Text>
-              <Text style={styles.cardText}>{text}</Text>
-            </View>
-          ))}
-        </View>
-        <Text style={[styles.sectionTitle, { marginTop: 16 }]}>
+        <Text style={styles.overviewTitle}>{recruitingProfile[language].skills}</Text>
+        <Text style={[styles.sectionTitle, { marginTop: 15 }]}>
           {t.labels.career}
         </Text>
-        {career.map(([period, company, role]) => (
-          <View key={company} style={styles.timelineItem}>
-            <Text style={styles.timelinePeriod}>{period}</Text>
-            <Text style={styles.timelineCompany}>{company}</Text>
-            <Text style={styles.timelineRole}>{role}</Text>
+        {career.map(([company, role, period, result]) => (
+          <View key={company} style={styles.overviewItem} wrap={false}>
+            <Text style={styles.overviewTitle}>{company} · {role} · {period}</Text>
+            <Text style={styles.overviewText}>{result}</Text>
           </View>
         ))}
+        <Text style={[styles.sectionTitle, { marginTop: 14 }]}>
+          {language === "ko" ? "이전 경력" : "Earlier Experience"}
+        </Text>
         {t.previous.map(([name, period, role, text]) => (
           <View key={name} style={styles.timelineItem}>
             <Text style={styles.timelinePeriod}>{period}</Text>

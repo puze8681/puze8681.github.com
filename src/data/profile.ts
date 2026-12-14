@@ -1,5 +1,28 @@
 import { Profile } from "./types";
 
+export const recruitingProfile = {
+  ko: {
+    headline: "모바일 중심 Product Engineer · 개발 경력 7년",
+    focus: "Flutter로 iOS·Android 앱을 개발하고, 첫 출시부터 배포와 운영까지 맡아 왔습니다.",
+    currentRole: "현재 Pinta AI에서 Forward Deployed Engineer로 고객사의 AI 보안 제품 기술 도입을 담당합니다.",
+    skills: "Flutter · Dart · Kotlin · Swift · Python",
+    highlights: [
+      ["화이트블록", "잇츠미 첫 버전 2개월 만에 출시 · 2026년 2월 기준 두 제품 13개 대학 도입"],
+      ["하이퍼노바", "헤이링 AI 모바일 빌드 시간 21분대 → 6분대"],
+    ],
+  },
+  en: {
+    headline: "Mobile-focused Product Engineer · 7 years of experience",
+    focus: "I build Flutter apps for iOS and Android and take them from first release through ongoing operations.",
+    currentRole: "I currently work at Pinta AI as a Forward Deployed Engineer, leading technical implementation for customers adopting Pinta’s AI security products.",
+    skills: "Flutter · Dart · Kotlin · Swift · Python",
+    highlights: [
+      ["Whiteblock", "Launched ItsMe in two months. ItsMe and ItsMeal reached 13 universities by February 2026."],
+      ["Hypernova", "Cut Heyring AI mobile build time from about 21 to about 6 minutes."],
+    ],
+  },
+} as const;
+
 export const profile: Profile = {
   name: {
     ko: "박태준",
@@ -15,8 +38,8 @@ export const profile: Profile = {
   linkedin: "https://linkedin.com/in/puze8681",
   portfolio: "https://puze8681.github.io",
   summary: {
-    ko: "모바일 앱을 중심으로 7년간 제품을 개발하며 첫 출시부터 고객 도입과 운영까지 맡아 왔습니다. 현재 Pinta AI에서 Forward Deployed Engineer로 고객사의 기술 도입 전반을 담당합니다.",
-    en: "I have seven years of experience building products with a focus on mobile apps, from first launch to customer rollout and ongoing operations. As a Forward Deployed Engineer at Pinta AI, I own the technical work for customer adoption, from requirements and integration through validation and rollout.",
+    ko: `개발 경력 7년. ${recruitingProfile.ko.focus} ${recruitingProfile.ko.currentRole}`,
+    en: `Mobile-focused Product Engineer with seven years of experience. ${recruitingProfile.en.focus} ${recruitingProfile.en.currentRole}`,
   },
 };
 

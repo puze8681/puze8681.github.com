@@ -34,24 +34,24 @@ const overviewData = {
     selectedTitle: "대표 프로젝트",
     works: [
       {
-        category: "화이트블록 · 제품 출시와 확장",
+        category: "화이트블록 · 대학 생활 앱과 매장 운영 시스템",
         title: "잇츠미·잇츠밀",
         summary: "합류 후 2개월 만에 잇츠미를 출시했고, 한국외대가 첫 고객사가 됐습니다. 외부 POS·키오스크 연동을 검토한 뒤 잇츠밀을 자체 개발했습니다.",
         outcome: "첫 고객에서 13개 대학 도입까지 · 2026년 2월 기준",
         href: "/portfolio/itsme",
       },
       {
-        category: "하이퍼노바 · 모바일 제품 개발",
+        category: "하이퍼노바 · AI 전화 언어 학습 앱",
         title: "헤이링 AI",
         summary: "일본어 학습과 표현 저장 기능을 출시하고 모바일 CI/CD를 개선했습니다. 예약 통화의 병목을 분석해 처리 구조를 설계했습니다.",
         outcome: "모바일 빌드 시간 21분대 → 6분대",
         href: "/portfolio/heyring-ai",
       },
       {
-        category: "외부 프로젝트 · AI 서비스 개발·운영",
+        category: "외부 프로젝트 · 생활기록부 기반 입시 면접 연습",
         title: "댓츠원 면접 AI",
         summary: "생활기록부 기반 질문, 음성·텍스트 답변, 문항별 피드백을 제공하는 학생용 서비스를 개발하고 배포했습니다.",
-        outcome: "운영 중 답변 보존과 결과 저장 실패 후 복구 개선",
+        outcome: "새로고침 시 작성 중인 답변 유지 · 결과 저장 실패 시 복구",
         href: "/portfolio/thats-one-interview-ai",
       },
     ],
@@ -85,24 +85,24 @@ const overviewData = {
     selectedTitle: "Selected Projects",
     works: [
       {
-        category: "Whiteblock · Product Launch and Growth",
+        category: "Whiteblock · Campus Life App and Store Operations",
         title: "ItsMe and ItsMeal",
         summary: "Launched ItsMe within two months of joining, with HUFS as its first customer. Built ItsMeal in-house after evaluating external POS and kiosk systems.",
         outcome: "Grew from the first customer to 13 universities by February 2026",
         href: "/portfolio/itsme",
       },
       {
-        category: "Hypernova · Mobile Product Engineering",
+        category: "Hypernova · AI Phone-Based Language Learning",
         title: "Heyring AI",
         summary: "Shipped Japanese learning and vocabulary saving, improved mobile CI/CD, and designed a new architecture for scheduled calls.",
         outcome: "Mobile build time: about 21 min → about 6 min",
         href: "/portfolio/heyring-ai",
       },
       {
-        category: "Client Project · AI Product Development",
+        category: "Client Project · Admissions Interview Practice",
         title: "That'sOne AI Interview Practice",
         summary: "Built and deployed a web app that generates interview questions from school records and gives students feedback on spoken or written answers.",
-        outcome: "Preserved draft answers and improved recovery after failed saves",
+        outcome: "Kept draft answers on refresh and recovered results after failed saves",
         href: "/portfolio/thats-one-interview-ai",
       },
     ],
@@ -115,28 +115,7 @@ export default function Dashboard() {
 
   return (
     <section className="section-padding w-full bg-[var(--bg-surface)] py-14 md:py-20">
-      <div className="flex flex-col gap-16 md:gap-24">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
-          <div className="flex flex-col gap-4">
-            <h2 className="max-w-xl text-3xl font-bold text-[var(--text-primary)] sm:text-4xl md:text-5xl">
-              {content.title}
-            </h2>
-            <p className="max-w-xl text-base leading-[1.75] text-[var(--text-secondary)] md:text-lg">
-              {content.description}
-            </p>
-          </div>
-
-          <div className="grid gap-3 sm:grid-cols-2 md:gap-4">
-            {content.capabilities.map((capability) => (
-              <article key={capability.title} className="flex flex-col gap-3 rounded-xl bg-[var(--bg-inset)] p-5 md:p-6">
-                <capability.icon className="h-5 w-5 text-[var(--accent-cyan)]" aria-hidden="true" />
-                <h3 className="text-lg font-bold text-[var(--text-primary)]">{capability.title}</h3>
-                <p className="text-sm leading-[1.7] text-[var(--text-secondary)]">{capability.description}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-
+      <div className="flex flex-col gap-12 md:gap-16">
         <div id="selected-work" className="scroll-mt-20 flex flex-col gap-8 md:gap-10">
           <div className="flex flex-col gap-3">
             <h2 className="text-3xl font-bold text-[var(--text-primary)] sm:text-4xl md:text-5xl">
@@ -173,6 +152,28 @@ export default function Dashboard() {
             ))}
           </div>
         </div>
+
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+          <div className="flex flex-col gap-4">
+            <h2 className="max-w-xl text-3xl font-bold text-[var(--text-primary)] sm:text-4xl md:text-5xl">
+              {content.title}
+            </h2>
+            <p className="max-w-xl text-base leading-[1.75] text-[var(--text-secondary)] md:text-lg">
+              {content.description}
+            </p>
+          </div>
+
+          <div className="grid gap-3 sm:grid-cols-2 md:gap-4">
+            {content.capabilities.map((capability) => (
+              <article key={capability.title} className="flex flex-col gap-3 rounded-xl bg-[var(--bg-inset)] p-5 md:p-6">
+                <capability.icon className="h-5 w-5 text-[var(--accent-cyan)]" aria-hidden="true" />
+                <h3 className="text-lg font-bold text-[var(--text-primary)]">{capability.title}</h3>
+                <p className="text-sm leading-[1.7] text-[var(--text-secondary)]">{capability.description}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+
       </div>
     </section>
   );

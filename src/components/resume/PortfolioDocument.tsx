@@ -11,7 +11,7 @@ import {
   Text,
   View,
 } from "@react-pdf/renderer";
-import { profile } from "@/data/profile";
+import { profile, recruitingProfile } from "@/data/profile";
 import DocumentFooter from "@/components/resume/DocumentFooter";
 
 const isBrowser = typeof window !== "undefined";
@@ -58,21 +58,14 @@ const styles = StyleSheet.create({
   coverRole: {
     fontSize: 15,
     color: "#CBD5E1",
-    marginBottom: 28,
+    marginBottom: 14,
     lineHeight: 1.35,
-  },
-  coverStatement: {
-    fontSize: 19,
-    fontWeight: 700,
-    lineHeight: 1.5,
-    maxWidth: 390,
-    marginBottom: 22,
   },
   coverSummary: {
     fontSize: 10.2,
     lineHeight: 1.78,
     color: "#CBD5E1",
-    maxWidth: 390,
+    maxWidth: 450,
   },
   coverBottom: {
     position: "absolute",
@@ -124,14 +117,6 @@ const styles = StyleSheet.create({
     marginBottom: 9,
   },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: 9 },
-  capability: {
-    width: "48.9%",
-    minHeight: 80,
-    padding: 11,
-    backgroundColor: "#F8FAFC",
-    borderTop: "2px solid #0F172A",
-    borderRadius: 3,
-  },
   cardTitle: {
     fontSize: 10,
     fontWeight: 700,
@@ -140,14 +125,11 @@ const styles = StyleSheet.create({
     lineHeight: 1.35,
   },
   cardText: { fontSize: 8.05, color: "#475569", lineHeight: 1.62 },
-  workCard: {
-    width: "32.1%",
-    minHeight: 116,
-    padding: 11,
-    backgroundColor: "#F1F5F9",
-    borderRadius: 4,
-  },
-  workMeta: { fontSize: 7.1, color: "#64748B", marginBottom: 5 },
+  coverCases: { marginTop: 31 },
+  coverCasesHeading: { fontSize: 13, fontWeight: 700, color: "#F8FAFC", marginBottom: 8 },
+  coverCase: { borderTop: "1px solid #334155", paddingVertical: 12 },
+  coverCaseTitle: { fontSize: 12, fontWeight: 700, color: "#67E8F9", textDecoration: "none", marginBottom: 5 },
+  coverCaseDetail: { fontSize: 9.5, lineHeight: 1.6, color: "#E2E8F0" },
   resultRow: { flexDirection: "row", gap: 8, marginBottom: 16 },
   resultCard: {
     flex: 1,
@@ -261,64 +243,18 @@ const styles = StyleSheet.create({
 
 type Language = "ko" | "en";
 
-const ko = {
-  statement: "모바일 앱을 개발하고\n고객 도입과 운영까지 맡습니다.",
-  summary:
-    profile.summary.ko,
-  capabilities: [
-    [
-      "고객 기술 도입",
-      "고객 요구 파악부터 기술 연동·검증·배포까지 도입 전반을 담당하고 현장에서 발견한 요구를 제품에 반영합니다.",
-    ],
-    [
-      "모바일 앱 개발·운영",
-      "Flutter iOS·Android 앱의 구조, 기능, 배포와 운영 품질을 제품 단위로 책임집니다.",
-    ],
-    [
-      "0→1 제품화와 확장",
-      "고객과 제품이 없는 단계에서 첫 버전을 만들고 실제 도입과 장기 운영까지 이어갑니다.",
-    ],
-    [
-      "웹·백엔드·현장 시스템 연동",
-      "웹·백엔드·인프라에 AI 기능과 결제·키오스크·프린터 등 현장 시스템을 연동합니다.",
-    ],
+const selectedCases = {
+  ko: [
+    ["itsme-case", "잇츠미·잇츠밀", "대학 생활 앱과 매장 운영 시스템. 잇츠미를 2개월 만에 출시하고 잇츠밀을 자체 개발했습니다. 2026년 2월 기준 두 제품은 13개 대학에 도입됐습니다."],
+    ["heyring-case", "헤이링 AI", "AI 전화 언어 학습 앱. 일본어 학습과 단어·표현 저장 기능을 출시하고, 모바일 빌드 시간을 21분대에서 6분대로 줄였습니다."],
+    ["interview-case", "댓츠원 면접 AI", "생활기록부 기반 입시 면접 연습 서비스. 개발과 운영을 맡아 새로고침 시 답변을 유지하고 결과 저장 실패 시 복구할 수 있게 했습니다."],
   ],
-  selected: [
-    ["잇츠미·잇츠밀", "화이트블록", "첫 출시에서 13개 대학 도입까지"],
-    ["헤이링 AI", "하이퍼노바", "빌드 21분대에서 6분대로 단축, 일본어 학습 출시"],
-    ["댓츠원 면접 AI", "외부 프로젝트", "학생용 면접 서비스 개발·운영, 답변 보존과 결과 복구 개선"],
+  en: [
+    ["itsme-case", "ItsMe and ItsMeal", "A campus life app and store operations system. Launched ItsMe in two months and built ItsMeal in-house. The two products reached 13 universities by February 2026."],
+    ["heyring-case", "Heyring AI", "An AI phone-based language learning app. Shipped Japanese lessons and a vocabulary-saving feature and cut mobile build time from about 21 to about 6 minutes."],
+    ["interview-case", "That'sOne AI Interview Practice", "An admissions interview practice app based on school records. I built the app and continue to operate it. Students can keep draft answers after a refresh and recover results after a failed save."],
   ],
-};
-
-const en = {
-  statement:
-    "I build mobile products and support\ncustomer rollout and ongoing operations.",
-  summary:
-    profile.summary.en,
-  capabilities: [
-    [
-      "Lead technical adoption",
-      "Own requirements, integration, validation and deployment across the adoption process, and feed customer needs back into the product.",
-    ],
-    [
-      "Own the mobile product",
-      "Own Flutter iOS and Android architecture, features, delivery, and operational quality as one product.",
-    ],
-    [
-      "Build zero-to-one and scale",
-      "Create the first usable version before customers exist and carry it into adoption and long-term operations.",
-    ],
-    [
-      "Web, backend, and hardware integration",
-      "Integrate web and backend services with AI features, payment systems, kiosks, and printers.",
-    ],
-  ],
-  selected: [
-    ["ItsMe and ItsMeal", "Whiteblock", "From first launch to adoption across 13 universities"],
-    ["Heyring AI", "Hypernova", "Cut build time from about 21 to 6 minutes and shipped Japanese learning"],
-    ["That'sOne AI Interview Practice", "Client project", "Built and operated the interview app and improved draft and result recovery"],
-  ],
-};
+} as const;
 
 function Header({
   section,
@@ -401,7 +337,7 @@ export default function PortfolioDocument({
   language: Language;
 }) {
   const isKo = language === "ko";
-  const t = isKo ? ko : en;
+  const overview = recruitingProfile[language];
   return (
     <Document
       title={`${profile.name[language]} - Portfolio`}
@@ -409,11 +345,18 @@ export default function PortfolioDocument({
     >
       <Page size="A4" style={styles.cover}>
         <Text style={styles.coverName}>{profile.name[language]}</Text>
-        <Text style={styles.coverRole}>
-          Forward Deployed Engineer · Product Engineer
-        </Text>
-        <Text style={styles.coverStatement}>{t.statement}</Text>
-        <Text style={styles.coverSummary}>{t.summary}</Text>
+        <Text style={styles.coverRole}>{overview.headline}</Text>
+        <Text style={styles.coverSummary}>{overview.currentRole}</Text>
+        <Text style={styles.coverSummary}>{overview.focus}</Text>
+        <View style={styles.coverCases}>
+          <Text style={styles.coverCasesHeading}>{isKo ? "대표 프로젝트" : "Selected Projects"}</Text>
+          {selectedCases[language].map(([id, title, detail]) => (
+            <View key={id} style={styles.coverCase} wrap={false}>
+              <Link src={`#${id}`} style={styles.coverCaseTitle}>{title}</Link>
+              <Text style={styles.coverCaseDetail}>{detail}</Text>
+            </View>
+          ))}
+        </View>
         <View style={styles.coverBottom}>
           <View>
             <Link style={styles.coverContact} src={`mailto:${profile.email}`}>{profile.email}</Link>
@@ -433,44 +376,7 @@ export default function PortfolioDocument({
         </View>
       </Page>
 
-      <Page size="A4" style={styles.page}>
-        <Header
-          section={isKo ? "소개 · 핵심 역량" : "PROFILE · CAPABILITIES"}
-          language={language}
-        />
-        <Heading
-          eyebrow="01 · PROFILE"
-          title={
-            isKo
-              ? "모바일을 중심으로 제품 전반을 책임집니다"
-              : "Owning the Whole Product from a Mobile Core"
-          }
-          intro={t.summary}
-        />
-        <View style={styles.grid}>
-          {t.capabilities.map(([title, text]) => (
-            <View key={title} style={styles.capability} wrap={false}>
-              <Text style={styles.cardTitle}>{title}</Text>
-              <Text style={styles.cardText}>{text}</Text>
-            </View>
-          ))}
-        </View>
-        <Text style={[styles.sectionTitle, { marginTop: 18 }]}>
-          {isKo ? "대표 프로젝트" : "Selected Projects"}
-        </Text>
-        <View style={styles.grid}>
-          {t.selected.map(([title, meta, text]) => (
-            <View key={title} style={styles.workCard} wrap={false}>
-              <Text style={styles.cardTitle}>{title}</Text>
-              <Text style={styles.workMeta}>{meta}</Text>
-              <Text style={styles.cardText}>{text}</Text>
-            </View>
-          ))}
-        </View>
-        <Footer language={language} />
-      </Page>
-
-      <Page size="A4" style={styles.page}>
+      <Page id="itsme-case" size="A4" style={styles.page}>
         <Header
           section={
             isKo
@@ -632,7 +538,7 @@ export default function PortfolioDocument({
         <Footer language={language} />
       </Page>
 
-      <Page size="A4" style={styles.page}>
+      <Page id="heyring-case" size="A4" style={styles.page}>
         <Header
           section={
             isKo ? "대표 작업 · 헤이링 AI" : "SELECTED WORK · HEYRING AI"
@@ -737,7 +643,7 @@ export default function PortfolioDocument({
         <Footer language={language} />
       </Page>
 
-      <Page size="A4" style={styles.page}>
+      <Page id="interview-case" size="A4" style={styles.page}>
         <Header
           section={isKo ? "대표 작업 · 댓츠원 면접 AI" : "SELECTED WORK · THAT'SONE AI INTERVIEW PRACTICE"}
           language={language}
